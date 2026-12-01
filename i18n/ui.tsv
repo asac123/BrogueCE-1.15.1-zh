@@ -1,0 +1,301 @@
+id	source	files	category	reason	in_windows_build	occurrences	zh	notes
+S2153	  %sP: %sPlay from here  	src/brogue/IO.c:196	ui	menu/ui text	yes	1	  %sP：%s从此处播放  	
+S2154	  Play from here  	src/brogue/IO.c:198	ui	menu/ui text	yes	1	  从此处播放  	
+S2155	    %s---	src/brogue/IO.c:203, src/brogue/IO.c:225, src/brogue/IO.c:250, src/brogue/IO.c:288, src/brogue/IO.c:321 (+1 more)	ui	menu/ui text	yes	6		纯格式串不译（菜单分隔线）
+S2156	  %sk: %sFaster playback  	src/brogue/IO.c:208	ui	menu/ui text	yes	1	  %sk：%s加快播放  	
+S2157	  Faster playback  	src/brogue/IO.c:210	ui	menu/ui text	yes	1	  加快播放  	
+S2158	  %sj: %sSlower playback  	src/brogue/IO.c:217	ui	menu/ui text	yes	1	  %sj：%s减慢播放  	
+S2159	  Slower playback  	src/brogue/IO.c:219	ui	menu/ui text	yes	1	  减慢播放  	
+S2160	Waypoints:	src/brogue/IO.c:2222	ui	menu/ui text	yes	1	路径点：	
+S2161	Machines:	src/brogue/IO.c:2257	ui	menu/ui text	yes	1	机关：	
+S2162	Choke map:	src/brogue/IO.c:2285	ui	menu/ui text	yes	1	隘口图：	
+S2163	%s0-9: %sFast forward to turn  	src/brogue/IO.c:230	ui	menu/ui text	yes	1	%s0-9：%s快进至回合  	
+S2164	Loops:	src/brogue/IO.c:2309	ui	menu/ui text	yes	1	环路：	
+S2165	  Fast forward to turn  	src/brogue/IO.c:232	ui	menu/ui text	yes	1	  快进至回合  	
+S2166	It's too dark to explore!	src/brogue/IO.c:2357	ui	menu/ui text	yes	1	太黑了，无法探索！	
+S2167	I see no path for further exploration.	src/brogue/IO.c:2359, src/brogue/IO.c:2360	ui	menu/ui text	yes	2	没有可继续探索的路了。	
+S2168	  %s<:%s Previous Level  	src/brogue/IO.c:237	ui	menu/ui text	yes	1	  %s<：%s上一层  	
+S2169	  Previous Level  	src/brogue/IO.c:239	ui	menu/ui text	yes	1	  上一层  	
+S2170	Event error!	src/brogue/IO.c:2427	ui	menu/ui text	yes	1	事件错误！	
+S2171	  %s>:%s Next Level  	src/brogue/IO.c:244	ui	menu/ui text	yes	1	  %s>：%s下一层  	
+S2172	  Next Level  	src/brogue/IO.c:246	ui	menu/ui text	yes	1	  下一层  	
+S2173	I see no way down.	src/brogue/IO.c:2499	ui	menu/ui text	yes	1	没有下去的路。	
+S2174	I see no way up.	src/brogue/IO.c:2508	ui	menu/ui text	yes	1	没有上去的路。	
+S2175	  %sZ: %sRest until better  	src/brogue/IO.c:255	ui	menu/ui text	yes	1	  %sZ：%s休息至恢复  	
+S2176	  Rest until better  	src/brogue/IO.c:257	ui	menu/ui text	yes	1	  休息至恢复  	
+S2177	Color effects disabled.	src/brogue/IO.c:2576, src/brogue/Recordings.c:1008	ui	menu/ui text	yes	2	色彩效果已关闭。	
+S2178	Color effects disabled. Press '\' again to enable.	src/brogue/IO.c:2576, src/brogue/Recordings.c:1008	ui	menu/ui text	yes	2	色彩效果已关闭。再按“\”开启。	
+S2179	Color effects enabled.	src/brogue/IO.c:2579, src/brogue/Recordings.c:1011	ui	menu/ui text	yes	2	色彩效果已开启。	
+S2180	Color effects enabled. Press '\' again to disable.	src/brogue/IO.c:2579, src/brogue/Recordings.c:1011	ui	menu/ui text	yes	2	色彩效果已开启。再按“\”关闭。	
+S2181	Stealth range displayed.	src/brogue/IO.c:2588, src/brogue/Recordings.c:1020	ui	menu/ui text	yes	2	潜行范围已显示。	
+S2182	Stealth range displayed. Press ']' again to hide.	src/brogue/IO.c:2588, src/brogue/Recordings.c:1020	ui	menu/ui text	yes	2	潜行范围已显示。再按“]”隐藏。	
+S2183	Stealth range hidden.	src/brogue/IO.c:2591, src/brogue/Recordings.c:1023	ui	menu/ui text	yes	2	潜行范围已隐藏。	
+S2184	Stealth range hidden. Press ']' again to display.	src/brogue/IO.c:2591, src/brogue/Recordings.c:1023	ui	menu/ui text	yes	2	潜行范围已隐藏。再按“]”显示。	
+S2185	Turn on autopilot?	src/brogue/IO.c:2603	ui	menu/ui text	yes	1	开启自动游玩？	新定术语：Autopilot 自动游玩
+S2186	Save this game and exit?	src/brogue/IO.c:2628	ui	menu/ui text	yes	1	保存本局并退出？	
+S2187	  %sA: %sAutopilot  	src/brogue/IO.c:263	ui	menu/ui text	yes	1	  %sA：%s自动游玩  	
+S2188	End this game and begin a new game?	src/brogue/IO.c:2633	ui	menu/ui text	yes	1	结束本局并开始新游戏？	
+S2189	Quit and abandon this game? (The save will be deleted.)	src/brogue/IO.c:2639	ui	menu/ui text	yes	1	退出并放弃本局？（存档将被删除。）	
+S2190	Quit	src/brogue/IO.c:2642, src/brogue/RogueMain.c:1211	ui	menu/ui text	yes	2	退出	
+S2191	  Autopilot  	src/brogue/IO.c:265	ui	menu/ui text	yes	1	  自动游玩  	
+S2192	Switched to text mode. Press 'G' again to enable tiles.	src/brogue/IO.c:2651, src/brogue/Recordings.c:1033	ui	menu/ui text	yes	2	已切换到文字模式。再按“G”启用图块。	
+S2193	Switched to text mode.	src/brogue/IO.c:2652, src/brogue/Recordings.c:1034	ui	menu/ui text	yes	2	已切换到文字模式。	
+S2194	Switched to graphical tiles. Press 'G' again to enable hybrid mode.	src/brogue/IO.c:2656, src/brogue/Recordings.c:1038	ui	menu/ui text	yes	2	已切换到图形图块。再按“G”启用混合模式。	
+S2195	Switched to graphical tiles.	src/brogue/IO.c:2657, src/brogue/Recordings.c:1039	ui	menu/ui text	yes	2	已切换到图形图块。	
+S2196	Switched to hybrid mode. Press 'G' again to disable tiles.	src/brogue/IO.c:2661, src/brogue/Recordings.c:1043	ui	menu/ui text	yes	2	已切换到混合模式。再按“G”关闭图块。	
+S2197	Switched to hybrid mode.	src/brogue/IO.c:2662, src/brogue/Recordings.c:1044	ui	menu/ui text	yes	2	已切换到混合模式。	
+S2198	 Screenshot saved in save directory 	src/brogue/IO.c:2693	ui	menu/ui text	yes	1	 截图已保存到存档目录 	
+S2199	  %sT: %sRe-throw at last monster  	src/brogue/IO.c:271	ui	menu/ui text	yes	1	  %sT：%s向上一怪物再掷  	
+S2200	  Re-throw at last monster  	src/brogue/IO.c:273	ui	menu/ui text	yes	1	  向上一怪物再掷  	
+S2201	  %s&: %sEasy mode  	src/brogue/IO.c:280	ui	menu/ui text	yes	1	  %s&：%s简单模式  	
+S2202	  Easy mode  	src/brogue/IO.c:282	ui	menu/ui text	yes	1	  简单模式  	
+S2203	 -- Press space or click to continue -- 	src/brogue/IO.c:2920, src/brogue/IO.c:3341	ui	menu/ui text	yes	2	 -- 按空格或点击继续 -- 	
+S2204	  %s\: %s[%s] Hide color effects  	src/brogue/IO.c:294	ui	menu/ui text	yes	1	  %s\：%s[%s]隐藏色彩效果  	
+S2205	     %sY%ses     	src/brogue/IO.c:2948	ui	menu/ui text	yes	1	     %s是%s     	Yes/No确认按钮：原文以着色字母Y标示，中文以首字着色代替
+S2206	     %sN%so      	src/brogue/IO.c:2955	ui	menu/ui text	yes	1	     %s否%s      	Yes/No确认按钮：原文以着色字母N标示，中文以首字着色代替
+S2207	  [%s] Hide color effects  	src/brogue/IO.c:296	ui	menu/ui text	yes	1	  [%s]隐藏色彩效果  	
+S2208	  %s]: %s[%s] Display stealth range  	src/brogue/IO.c:302	ui	menu/ui text	yes	1	  %s]：%s[%s]显示潜行范围  	
+S2209	%s (many)	src/brogue/IO.c:3031	ui	menu/ui text	yes	1	%s（多件）	
+S2210	%s (x%d)	src/brogue/IO.c:3033	ui	menu/ui text	yes	1	%s（x%d）	
+S2211	  [%s] Show stealth range  	src/brogue/IO.c:304	ui	menu/ui text	yes	1	  [%s]显示潜行范围  	
+S2212	; %s	src/brogue/IO.c:3086	ui	menu/ui text	yes	1	；%s	
+S2213	".
+%s"	src/brogue/IO.c:3089	ui	menu/ui text	yes	1	"。
+%s"	
+S2214	  %sG: %s[%c] Enable graphics  	src/brogue/IO.c:312	ui	menu/ui text	yes	1	  %sG：%s[%c]启用图形图块  	
+S2215	 X~	src/brogue/IO.c:312, src/brogue/IO.c:314	ui	menu/ui text	yes	2		存疑：含义不明（疑似图形开关旁的标记），暂不译
+S2216	  [%c] Enable graphics  	src/brogue/IO.c:314	ui	menu/ui text	yes	1	  [%c]启用图形图块  	
+S2217	  %sF: %sFeats             	src/brogue/IO.c:326	ui	menu/ui text	yes	1	  %sF：%s成就             	
+S2218	  Feats             	src/brogue/IO.c:328	ui	menu/ui text	yes	1	  成就             	
+S2219	  %sD: %sDiscovered items  	src/brogue/IO.c:333	ui	menu/ui text	yes	1	  %sD：%s已发现物品  	
+S2220	  Discovered items  	src/brogue/IO.c:335	ui	menu/ui text	yes	1	  已发现物品  	
+S2221	  %sC: %sCreate item or monster  	src/brogue/IO.c:341	ui	menu/ui text	yes	1	  %sC：%s生成物品或怪物  	
+S2222	  Create item or monster  	src/brogue/IO.c:343	ui	menu/ui text	yes	1	  生成物品或怪物  	
+S2223	  %s~: %sView dungeon seed  	src/brogue/IO.c:349	ui	menu/ui text	yes	1	  %s~：%s查看地牢种子  	
+S2224	  View dungeon seed  	src/brogue/IO.c:351	ui	menu/ui text	yes	1	  查看地牢种子  	
+S2225	  %s?: %sHelp  	src/brogue/IO.c:356	ui	menu/ui text	yes	1	  %s?：%s帮助  	
+S2226	"
+Asked to decode a color escape that didn't exist!"	src/brogue/IO.c:3581	ui	menu/ui text	yes	1	"
+试图解码一个不存在的颜色转义！"	
+S2227	  %sO: %sOpen saved game  	src/brogue/IO.c:367	ui	menu/ui text	yes	1	  %sO：%s打开存档  	
+S2228	  Open saved game  	src/brogue/IO.c:369	ui	menu/ui text	yes	1	  打开存档  	
+S2229	  %sV: %sView saved recording  	src/brogue/IO.c:374	ui	menu/ui text	yes	1	  %sV：%s查看录像  	
+S2230	   -- PLAYBACK --   	src/brogue/IO.c:3750	ui	menu/ui text	yes	1	   -- 录像回放 --   	
+S2231	Turn %li/%li	src/brogue/IO.c:3752	ui	menu/ui text	yes	1	回合 %li/%li	
+S2232	    [OUT OF SYNC]   	src/brogue/IO.c:3756	ui	menu/ui text	yes	1	    [不同步]   	
+S2233	      [PAUSED]      	src/brogue/IO.c:3758	ui	menu/ui text	yes	1	      [已暂停]      	
+S2234	  View saved recording  	src/brogue/IO.c:376	ui	menu/ui text	yes	1	  查看录像  	
+S2235	  %sS: %sSave and exit  	src/brogue/IO.c:382	ui	menu/ui text	yes	1	  %sS：%s保存并退出  	
+S2236	  Save and exit  	src/brogue/IO.c:384	ui	menu/ui text	yes	1	  保存并退出  	
+S2237	  -- Depth: %i --%s   	src/brogue/IO.c:3904	ui	menu/ui text	yes	1	  -- 层数：%i --%s   	
+S2238	  %sQ: %sQuit %s  	src/brogue/IO.c:391	ui	menu/ui text	yes	1	  %sQ：%s退出%s  	
+S2239	and abandon game	src/brogue/IO.c:391, src/brogue/IO.c:393	ui	menu/ui text	yes	2	并放弃本局	
+S2240	to title screen	src/brogue/IO.c:391, src/brogue/IO.c:393	ui	menu/ui text	yes	2	返回标题画面	
+S2241	  Quit %s  	src/brogue/IO.c:393	ui	menu/ui text	yes	1	  退出%s  	
+S2242	          -- Commands --	src/brogue/IO.c:4071	ui	menu/ui text	yes	1	          -- 命令 --	
+S2243	          mouse  ****move cursor (including to examine monsters and terrain)	src/brogue/IO.c:4073	ui	menu/ui text	yes	1	          鼠标  ****移动光标（包括查看怪物和地形）	
+S2244	          click  ****travel	src/brogue/IO.c:4074	ui	menu/ui text	yes	1	          点击  ****移动	
+S2245	  control-click  ****advance one space	src/brogue/IO.c:4075	ui	menu/ui text	yes	1	  Ctrl+点击  ****前进一格	
+S2246	       <return>  ****enable keyboard cursor control	src/brogue/IO.c:4076	ui	menu/ui text	yes	1	       <回车>  ****启用键盘光标控制	
+S2247	    <space/esc>  ****disable keyboard cursor control	src/brogue/IO.c:4077	ui	menu/ui text	yes	1	    <空格/esc>  ****关闭键盘光标控制	
+S2248	hjklyubn, arrow keys, or numpad  ****move or attack (control or shift to run)	src/brogue/IO.c:4078	ui	menu/ui text	yes	1	hjklyubn、方向键或小键盘  ****移动或攻击（按住 Ctrl 或 Shift 为奔跑）	
+S2249	a/e/r/t/d/c/R/w  ****apply/equip/remove/throw/drop/call/relabel/swap an item	src/brogue/IO.c:4080	ui	menu/ui text	yes	1	a/e/r/t/d/c/R/w  ****使用/装备/卸下/投掷/丢弃/称呼/重命名/交换物品	
+S2250	              T  ****re-throw last item at last monster	src/brogue/IO.c:4081	ui	menu/ui text	yes	1	              T  ****向上一怪物再掷上一物品	
+S2251	 i, right-click  ****view inventory	src/brogue/IO.c:4082	ui	menu/ui text	yes	1	 i、右键  ****查看物品栏	
+S2252	              D  ****list discovered items	src/brogue/IO.c:4083	ui	menu/ui text	yes	1	              D  ****列出已发现物品	
+S2253	              z  ****rest once	src/brogue/IO.c:4085	ui	menu/ui text	yes	1	              z  ****休息一回合	
+S2254	              Z  ****rest for 100 turns or until something happens	src/brogue/IO.c:4086	ui	menu/ui text	yes	1	              Z  ****休息 100 回合或直至有情况发生	
+S2255	              s  ****search for secrets (control-s: long search)	src/brogue/IO.c:4087	ui	menu/ui text	yes	1	              s  ****搜索密门（Ctrl+S：长时间搜索）	
+S2256	           <, >  ****travel to stairs	src/brogue/IO.c:4088	ui	menu/ui text	yes	1	           <、>  ****前往楼梯	
+S2257	              x  ****auto-explore (control-x: fast forward)	src/brogue/IO.c:4089	ui	menu/ui text	yes	1	              x  ****自动探索（Ctrl+X：快进）	
+S2258	              A  ****autopilot (control-A: fast forward)	src/brogue/IO.c:4090	ui	menu/ui text	yes	1	              A  ****自动游玩（Ctrl+A：快进）	
+S2259	              M  ****display old messages	src/brogue/IO.c:4091	ui	menu/ui text	yes	1	              M  ****查看旧消息	
+S2260	              G  ****toggle graphical tiles (when available)	src/brogue/IO.c:4092	ui	menu/ui text	yes	1	              G  ****切换图形图块（可用时）	
+S2261	              S  ****save and exit	src/brogue/IO.c:4094	ui	menu/ui text	yes	1	              S  ****保存并退出	
+S2262	              Q  ****quit and abandon game	src/brogue/IO.c:4095	ui	menu/ui text	yes	1	              Q  ****退出并放弃本局	
+S2263	              \  ****disable/enable color effects	src/brogue/IO.c:4097	ui	menu/ui text	yes	1	              \  ****关闭/开启色彩效果	
+S2264	              ]  ****display/hide stealth range	src/brogue/IO.c:4098	ui	menu/ui text	yes	1	              ]  ****显示/隐藏潜行范围	
+S2265	    <space/esc>  ****clear message or cancel command	src/brogue/IO.c:4099	ui	menu/ui text	yes	1	    <空格/esc>  ****清除消息或取消命令	
+S2266	        -- press space or click to continue --	src/brogue/IO.c:4101	ui	menu/ui text	yes	1	        -- 按空格或点击继续 --	
+S2267	 (%i%%)	src/brogue/IO.c:4177	ui	menu/ui text	yes	1	 （%i%%）	
+S2268	-- FEATS --	src/brogue/IO.c:4198	ui	menu/ui text	yes	1	-- 成就 --	
+S2269	%*s %s%s %s	src/brogue/IO.c:4215	ui	menu/ui text	yes	1		纯格式串不译
+S2270	-- LEGEND --	src/brogue/IO.c:4220	ui	menu/ui text	yes	1	-- 图例 --	
+S2271	%sFailed(-)  %sAchieved(+)  	src/brogue/IO.c:4222	ui	menu/ui text	yes	1	%s未达成(-)  %s已达成(+)  	
+S2272	-- press any key to continue --	src/brogue/IO.c:4225, src/brogue/IO.c:4263	ui	menu/ui text	yes	2	-- 按任意键继续 --	
+S2273	-- touch anywhere to continue --	src/brogue/IO.c:4225, src/brogue/IO.c:4263	ui	menu/ui text	yes	2	-- 触摸任意处继续 --	
+S2274	-- SCROLLS --	src/brogue/IO.c:4248	ui	menu/ui text	yes	1	-- 卷轴 --	
+S2275	-- RINGS --	src/brogue/IO.c:4251	ui	menu/ui text	yes	1	-- 戒指 --	
+S2276	-- POTIONS --	src/brogue/IO.c:4254	ui	menu/ui text	yes	1	-- 药水 --	
+S2277	-- STAFFS --	src/brogue/IO.c:4257	ui	menu/ui text	yes	1	-- 法杖 --	
+S2278	-- WANDS --	src/brogue/IO.c:4260	ui	menu/ui text	yes	1	-- 魔杖 --	
+S2279	-- HIGH SCORES --	src/brogue/IO.c:4302	ui	menu/ui text	yes	1	-- 最高分 --	
+S2280	%s%i)	src/brogue/IO.c:4314	ui	menu/ui text	yes	1		纯格式串不译
+S2281	%li	src/brogue/IO.c:4318, src/brogue/RogueMain.c:1270, src/brogue/RogueMain.c:1281, src/brogue/RogueMain.c:1294, src/brogue/RogueMain.c:1304	ui	menu/ui text	yes	5		纯格式串不译
+S2282	Press space to continue.	src/brogue/IO.c:4331, src/brogue/IO.c:4332	ui	menu/ui text	yes	2	按空格继续。	
+S2283	Touch anywhere to continue.	src/brogue/IO.c:4331, src/brogue/IO.c:4332, src/brogue/MainMenu.c:1062, src/brogue/MainMenu.c:1063	ui	menu/ui text	yes	4	触摸任意处继续。	
+S2284	easy mode; 	src/brogue/IO.c:4396	ui	menu/ui text	yes	1	简单模式； 	
+S2285	wizard mode; 	src/brogue/IO.c:4398	ui	menu/ui text	yes	1	巫师模式； 	
+S2286	Dungeon seed HIDDEN; turn #%lu; %sversion %s	src/brogue/IO.c:4401	ui	menu/ui text	yes	1	地牢种子已隐藏；回合 #%lu；%s版本 %s	
+S2287	Dungeon seed #%llu; turn #%lu; %sversion %s	src/brogue/IO.c:4404	ui	menu/ui text	yes	1	地牢种子 #%llu；回合 #%lu；%s版本 %s	
+S2288	     (Dancing)      	src/brogue/IO.c:4498	ui	menu/ui text	yes	1	     （跳舞）      	
+S2289	     (Singing)      	src/brogue/IO.c:4499	ui	menu/ui text	yes	1	     （唱歌）      	
+S2290	  (Pontificating)   	src/brogue/IO.c:4500	ui	menu/ui text	yes	1	  （高谈阔论）   	
+S2291	     (Skipping)     	src/brogue/IO.c:4501	ui	menu/ui text	yes	1	     （蹦跳）     	
+S2292	     (Spinning)     	src/brogue/IO.c:4502	ui	menu/ui text	yes	1	     （旋转）     	
+S2293	      (Crying)      	src/brogue/IO.c:4503	ui	menu/ui text	yes	1	      （哭泣）      	
+S2294	     (Laughing)     	src/brogue/IO.c:4504	ui	menu/ui text	yes	1	     （大笑）     	
+S2295	     (Humming)      	src/brogue/IO.c:4505	ui	menu/ui text	yes	1	     （哼唱）      	
+S2296	    (Whistling)     	src/brogue/IO.c:4506	ui	menu/ui text	yes	1	    （吹口哨）     	
+S2297	    (Quivering)     	src/brogue/IO.c:4507	ui	menu/ui text	yes	1	    （颤抖）     	
+S2298	    (Muttering)     	src/brogue/IO.c:4508	ui	menu/ui text	yes	1	    （喃喃自语）     	
+S2299	    (Gibbering)     	src/brogue/IO.c:4509	ui	menu/ui text	yes	1	    （胡言乱语）     	
+S2300	     (Giggling)     	src/brogue/IO.c:4510	ui	menu/ui text	yes	1	     （咯咯笑）     	
+S2301	     (Moaning)      	src/brogue/IO.c:4511	ui	menu/ui text	yes	1	     （呻吟）      	
+S2302	    (Shrieking)     	src/brogue/IO.c:4512	ui	menu/ui text	yes	1	    （尖叫）     	
+S2303	   (Caterwauling)   	src/brogue/IO.c:4513	ui	menu/ui text	yes	1	   （嚎叫）   	
+S2304	 xxxx	src/brogue/IO.c:4554	ui	menu/ui text	yes	1		存疑：xxxx 含义不明，疑似占位符，暂不译
+S2305	(invisible)	src/brogue/IO.c:4557	ui	menu/ui text	yes	1	（隐形）	
+S2306	(dark)	src/brogue/IO.c:4560	ui	menu/ui text	yes	1	（黑暗）	
+S2307	(lit)	src/brogue/IO.c:4563	ui	menu/ui text	yes	1	（明亮）	
+S2308	: %s	src/brogue/IO.c:4567	ui	menu/ui text	yes	1		纯格式串不译
+S2309	xxxx(%s)	src/brogue/IO.c:4577	ui	menu/ui text	yes	1		存疑：xxxx 疑似占位符，暂不译
+S2310	Dead	src/brogue/IO.c:4603	ui	menu/ui text	yes	1	死亡	
+S2311	       Health       	src/brogue/IO.c:4605	ui	menu/ui text	yes	1	       血量       	
+S2312	(%s%i%%)	src/brogue/IO.c:4606	ui	menu/ui text	yes	1	（%s%i%%）	
+S2313	Health	src/brogue/IO.c:4609	ui	menu/ui text	yes	1	血量	
+S2314	Nutrition	src/brogue/IO.c:4617	ui	menu/ui text	yes	1	饱食度	新定术语：Nutrition 饱食度
+S2315	Nutrition (Hungry)	src/brogue/IO.c:4619	ui	menu/ui text	yes	1	饱食度（饥饿）	
+S2316	Nutrition (Weak)	src/brogue/IO.c:4621	ui	menu/ui text	yes	1	饱食度（虚弱）	
+S2317	Nutrition (Faint)	src/brogue/IO.c:4623	ui	menu/ui text	yes	1	饱食度（昏厥）	
+S2318	Flying	src/brogue/IO.c:4636	ui	menu/ui text	yes	1	飞行	
+S2319	 Unpause (%sspace%s) 	src/brogue/IO.c:464	ui	menu/ui text	yes	1	 取消暂停（%s空格%s） 	
+S2320	Fatal Poison	src/brogue/IO.c:4642	ui	menu/ui text	yes	1	致命毒素	
+S2321	%s (x%i)	src/brogue/IO.c:4649	ui	menu/ui text	yes	1	%s（x%i）	
+S2322	     Unpause     	src/brogue/IO.c:466	ui	menu/ui text	yes	1	     取消暂停     	
+S2323	Str: %s%i%s  Armor: %i	src/brogue/IO.c:4678	ui	menu/ui text	yes	1	力量：%s%i%s  防具：%i	
+S2324	Str: %s%i%s  Armor: %i?	src/brogue/IO.c:4684	ui	menu/ui text	yes	1	力量：%s%i%s  防具：%i？	
+S2325	Gold: %li	src/brogue/IO.c:4695	ui	menu/ui text	yes	1	金币：%li	
+S2326	%sStealth range: %i%s	src/brogue/IO.c:4712	ui	menu/ui text	yes	1	%s潜行范围：%i%s	
+S2327	Omniscience (%stab%s)	src/brogue/IO.c:472	ui	menu/ui text	yes	1	全知（%sTab%s）	
+S2328	      Negated       	src/brogue/IO.c:4722	ui	menu/ui text	yes	1	      已否定       	
+S2329	     (Captive)      	src/brogue/IO.c:4728	ui	menu/ui text	yes	1	     （被俘）      	
+S2330	     (Helpless)     	src/brogue/IO.c:4731	ui	menu/ui text	yes	1	     （无助）     	
+S2331	     (Sleeping)     	src/brogue/IO.c:4733	ui	menu/ui text	yes	1	     （睡眠）     	
+S2332	       (Ally)       	src/brogue/IO.c:4735	ui	menu/ui text	yes	1	       （盟友）       	
+S2333	     (Fleeing)      	src/brogue/IO.c:4737	ui	menu/ui text	yes	1	     （逃跑）      	
+S2334	   Omniscience   	src/brogue/IO.c:474	ui	menu/ui text	yes	1	   全知   	
+S2335	    (Worshiping)    	src/brogue/IO.c:4741	ui	menu/ui text	yes	1	    （膜拜）    	
+S2336	     (Guarding)     	src/brogue/IO.c:4744	ui	menu/ui text	yes	1	     （守卫）     	
+S2337	    (Wandering)     	src/brogue/IO.c:4746	ui	menu/ui text	yes	1	    （游荡）     	
+S2338	   (Off balance)    	src/brogue/IO.c:4749	ui	menu/ui text	yes	1	   （失衡）    	
+S2339	     (Hunting)      	src/brogue/IO.c:4751	ui	menu/ui text	yes	1	     （狩猎）      	
+S2340	 Next Turn (%sl%s) 	src/brogue/IO.c:480	ui	menu/ui text	yes	1	 下一回合（%sl%s） 	
+S2341	   Next Turn   	src/brogue/IO.c:482	ui	menu/ui text	yes	1	   下一回合   	
+S2342	  Menu  	src/brogue/IO.c:488	ui	menu/ui text	yes	1	  菜单  	
+S2343	   E%sx%splore   	src/brogue/IO.c:491	ui	menu/ui text	yes	1	   %s探%s索   	原文以着色字母 x 标示热键，中文以首字着色代替（以下分词按钮同）
+S2344	   Rest (%sz%s)   	src/brogue/IO.c:497	ui	menu/ui text	yes	1	   休息（%sz%s）   	
+S2345	     Rest     	src/brogue/IO.c:499	ui	menu/ui text	yes	1	     休息     	
+S2346	  Search (%ss%s)  	src/brogue/IO.c:505	ui	menu/ui text	yes	1	  搜索（%ss%s）  	
+S2347	   %sa%spply   	src/brogue/IO.c:5064	ui	menu/ui text	yes	1	   %s使%s用   	
+S2348	    Search    	src/brogue/IO.c:507	ui	menu/ui text	yes	1	    搜索    	
+S2349	  %sr%semove   	src/brogue/IO.c:5070	ui	menu/ui text	yes	1	  %s卸%s下   	
+S2350	   %se%squip   	src/brogue/IO.c:5074	ui	menu/ui text	yes	1	   %s装%s备   	
+S2351	   %sd%srop    	src/brogue/IO.c:5079	ui	menu/ui text	yes	1	   %s丢%s弃    	
+S2352	   %st%shrow   	src/brogue/IO.c:5083	ui	menu/ui text	yes	1	   %s投%s掷   	
+S2353	   %sc%sall    	src/brogue/IO.c:5088	ui	menu/ui text	yes	1	   %s称%s呼    	
+S2354	  %sR%selabel  	src/brogue/IO.c:5094	ui	menu/ui text	yes	1	  %s重%s命名  	
+S2355	    Menu    	src/brogue/IO.c:512	ui	menu/ui text	yes	1	    菜单    	
+S2356	   %sI%snventory   	src/brogue/IO.c:516	ui	menu/ui text	yes	1	   %s物%s品栏   	
+S2357	Examine what? (<hjklyubn>, mouse, or <tab>)	src/brogue/IO.c:584	ui	menu/ui text	yes	1	查看什么？（<hjklyubn>、鼠标或 <tab>）	
+S2358	High Score	src/brogue/MainMenu.c:1001	ui	menu/ui text	yes	1	最高分	
+S2359	Most Gold	src/brogue/MainMenu.c:1004	ui	menu/ui text	yes	1	最多金币	
+S2360	Most Lumenstones	src/brogue/MainMenu.c:1007	ui	menu/ui text	yes	1	最多光石	
+S2361	Deepest Level	src/brogue/MainMenu.c:1010	ui	menu/ui text	yes	1	最深层数	
+S2362	Average Depth	src/brogue/MainMenu.c:1023	ui	menu/ui text	yes	1	平均层数	
+S2363	Shortest Win (Turns)	src/brogue/MainMenu.c:1034	ui	menu/ui text	yes	1	最短通关（回合）	
+S2364	Longest Win Streak	src/brogue/MainMenu.c:1037	ui	menu/ui text	yes	1	最长连胜	
+S2365	Longest Mastery Streak	src/brogue/MainMenu.c:1040	ui	menu/ui text	yes	1	最长精通连胜	新定术语：Mastery 精通
+S2366	Current Win Streak	src/brogue/MainMenu.c:1043	ui	menu/ui text	yes	1	当前连胜	
+S2367	Current Mastery Streak	src/brogue/MainMenu.c:1046	ui	menu/ui text	yes	1	当前精通连胜	
+S2368	Press space or click to continue.	src/brogue/MainMenu.c:1062, src/brogue/MainMenu.c:1063	ui	menu/ui text	yes	2	按空格或点击继续。	
+S2369	  %sR%seset  	src/brogue/MainMenu.c:1073	ui	menu/ui text	yes	1	  %s重%s置  	
+S2370	  Reset  	src/brogue/MainMenu.c:1075	ui	menu/ui text	yes	1	  重置  	
+S2371	Reset recent stats?	src/brogue/MainMenu.c:1082	ui	menu/ui text	yes	1	重置近期统计？	
+S2372	%llu	src/brogue/MainMenu.c:1154, src/brogue/Recordings.c:1131, src/platform/main.c:69, src/platform/main.c:70	ui	menu/ui text	yes	4		纯格式串不译
+S2373	Generate dungeon with seed number:	src/brogue/MainMenu.c:1156	ui	menu/ui text	yes	1	用以下种子生成地牢：	
+S2374	Open saved game:	src/brogue/MainMenu.c:1194	ui	menu/ui text	yes	1	打开存档：	
+S2375	View recording:	src/brogue/MainMenu.c:1222	ui	menu/ui text	yes	1	查看录像：	
+S2376	     %sN%sew Game     	src/brogue/MainMenu.c:277	ui	menu/ui text	yes	1	     %s新%s游戏     	
+S2377	 *     %sP%slay       	src/brogue/MainMenu.c:278	ui	menu/ui text	yes	1	 *     %s游%s玩       	
+S2378	 *     %sV%siew       	src/brogue/MainMenu.c:279	ui	menu/ui text	yes	1	 *     %s查%s看       	
+S2379	       %sQ%suit       	src/brogue/MainMenu.c:280	ui	menu/ui text	yes	1	       %s退%s出       	
+S2380	  New %sS%seeded Game  	src/brogue/MainMenu.c:369	ui	menu/ui text	yes	1	  用%s种%s子开新局  	
+S2381	     %sL%soad Game     	src/brogue/MainMenu.c:370	ui	menu/ui text	yes	1	     %s读%s档     	
+S2382	  Change V%sa%sriant   	src/brogue/MainMenu.c:371	ui	menu/ui text	yes	1	  切换%s变%s体   	
+S2383	   Change %sM%sode     	src/brogue/MainMenu.c:372	ui	menu/ui text	yes	1	   切换%s模%s式     	
+S2384	   View %sR%secording  	src/brogue/MainMenu.c:377	ui	menu/ui text	yes	1	   查看%s录%s像  	
+S2385	    %sH%sigh Scores    	src/brogue/MainMenu.c:378	ui	menu/ui text	yes	1	    %s最%s高分    	
+S2386	    %sG%same Stats     	src/brogue/MainMenu.c:379	ui	menu/ui text	yes	1	    %s游%s戏统计     	
+S2387	"%sBrogue%s
+"	src/brogue/MainMenu.c:397	ui	menu/ui text	yes	1	"%sBrogue%s
+"	游戏名保留英文
+S2388	"Classic Brogue. The endlessly captivating masterpiece of dungeon adventuring.
+
+"	src/brogue/MainMenu.c:398	ui	menu/ui text	yes	1	"经典 Brogue。无尽迷人的地牢冒险杰作。
+
+"	
+S2389	"%sRapid Brogue%s
+"	src/brogue/MainMenu.c:400	ui	menu/ui text	yes	1	"%sRapid Brogue%s
+"	变体名保留英文
+S2390	"Die faster and more often in this quarter-length version of the classic game!
+
+"	src/brogue/MainMenu.c:402	ui	menu/ui text	yes	1	"在这个只有经典版四分之一长度的版本里，死得更快、死得更多！
+
+"	
+S2391	"%sBullet Brogue%s
+"	src/brogue/MainMenu.c:404	ui	menu/ui text	yes	1	"%sBullet Brogue%s
+"	变体名保留英文
+S2392	"No time? Death wish? Bullet Brogue is for you. Not best for new players!
+
+"	src/brogue/MainMenu.c:406	ui	menu/ui text	yes	1	"没时间？想找死？Bullet Brogue 就是为你准备的。不适合新手！
+
+"	
+S2393	  %sR%sapid Brogue     	src/brogue/MainMenu.c:409	ui	menu/ui text	yes	1	  %sR%sapid Brogue     	变体名保留英文
+S2394	     %sB%srogue        	src/brogue/MainMenu.c:410	ui	menu/ui text	yes	1	     %sB%srogue        	变体名保留英文
+S2395	   Bu%sl%slet Brogue   	src/brogue/MainMenu.c:411	ui	menu/ui text	yes	1	   Bu%sl%slet Brogue   	变体名保留英文
+S2396	"%sNormal Mode%s
+"	src/brogue/MainMenu.c:437	ui	menu/ui text	yes	1	"%s普通模式%s
+"	
+S2397	"Punishingly difficult. Maliciously alluring. Perfectly normal.
+
+"	src/brogue/MainMenu.c:438	ui	menu/ui text	yes	1	"难得残酷。诱人得恶毒。完全正常。
+
+"	
+S2398	"%sEasy Mode%s
+"	src/brogue/MainMenu.c:440	ui	menu/ui text	yes	1	"%s简单模式%s
+"	
+S2399	"Succumb to temptation and transform into a powerful demon, taking 20% as much damage. But great power comes at a great price -- you keep only 10% of your score.
+
+"	src/brogue/MainMenu.c:442	ui	menu/ui text	yes	1	"屈服于诱惑，化身为强大的恶魔，只承受 20% 的伤害。但强大的力量代价高昂——你只能保留 10% 的分数。
+
+"	
+S2400	"%sWizard Mode%s
+"	src/brogue/MainMenu.c:445	ui	menu/ui text	yes	1	"%s巫师模式%s
+"	
+S2401	Play as an invincible wizard that starts with legendary items and is magically reborn after every death. Summon monsters and make them friend or foe. Conjure any item out of thin air. (Your score is not saved.)	src/brogue/MainMenu.c:447	ui	menu/ui text	yes	1	扮演一位无敌的巫师，开局自带传奇物品，每次死亡后都会魔法重生。召唤怪物，化敌为友或反目成仇。凭空变出任何物品。（分数不保存。）	
+S2402	      %sW%sizard       	src/brogue/MainMenu.c:452	ui	menu/ui text	yes	1	      %s巫%s师       	
+S2403	       %sE%sasy        	src/brogue/MainMenu.c:453	ui	menu/ui text	yes	1	       %s简%s单        	
+S2404	      %sN%sormal       	src/brogue/MainMenu.c:454	ui	menu/ui text	yes	1	      %s普%s通       	
+S2405	Wizard Mode	src/brogue/MainMenu.c:52	ui	menu/ui text	yes	1	巫师模式	
+S2406	Easy Mode	src/brogue/MainMenu.c:54	ui	menu/ui text	yes	1	简单模式	
+S2407	%c) 	src/brogue/MainMenu.c:742	ui	menu/ui text	yes	1		纯格式串不译
+S2408	No applicable files found.	src/brogue/MainMenu.c:859	ui	menu/ui text	yes	1	没有找到适用的文件。	
+S2409	Mastered	src/brogue/MainMenu.c:905, src/brogue/MainMenu.c:911, src/brogue/MainMenu.c:998, src/brogue/RogueMain.c:1327	ui	menu/ui text	yes	4	征服	
+S2410	Escaped	src/brogue/MainMenu.c:905, src/brogue/MainMenu.c:995, src/brogue/RogueMain.c:1327	ui	menu/ui text	yes	3	逃脱	
+S2411	-- GAME STATS --	src/brogue/MainMenu.c:981	ui	menu/ui text	yes	1	-- 游戏统计 --	
+S2412	All Time	src/brogue/MainMenu.c:983	ui	menu/ui text	yes	1	全部	
+S2413	Recent	src/brogue/MainMenu.c:983	ui	menu/ui text	yes	1	近期	
+S2414	Games Played	src/brogue/MainMenu.c:986	ui	menu/ui text	yes	1	进行局数	
+S2415	Won	src/brogue/MainMenu.c:989	ui	menu/ui text	yes	1	获胜	
+S2416	Win Rate (%)	src/brogue/MainMenu.c:992	ui	menu/ui text	yes	1	胜率（%）	

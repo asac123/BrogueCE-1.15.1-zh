@@ -1,0 +1,5 @@
+id	source	file	zh	reason
+S1683	up	Recordings.c	上	录像按键名（方向键上）。总表 S1683 按 Monsters.c:1882 的“烧光了”译为“光了”，此处含义不同，按文件拆分；其余 up 出现处用总表译文。
+S2009	st	term.c	st	终端名比较常量（st 终端，strncmp(term, "st", 2)）。总表 S2009 按 RogueMain.c:147 的序数后缀译为空串，此处必须保留英文；其余 st 出现处用总表译文。
+S1196	on	Movement.c	在	方位介词（在地面上），与 Items.c 的“溅在”（药水泼洒）含义不同，按文件拆分
+S1196	on	Monsters.c	在	被困在（墙上/地形里），与 Items.c 的“溅在”含义不同，按文件拆分

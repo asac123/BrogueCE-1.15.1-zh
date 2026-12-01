@@ -1,0 +1,191 @@
+subsection	english	chinese	note
+3.1 通用词	Health	血量	开局 30 点上限
+3.1 通用词	Strength	力量	决定能拿多重的武器 / 穿多重的防具
+3.1 通用词	Depth	层数	越深越难
+3.1 通用词	Identify	鉴定	知道这东西到底是啥
+3.1 通用词	Enchant / Enchanting	附魔	让一件装备永久变强
+3.1 通用词	Remove Curse	解除诅咒	被诅咒的装备脱不下来就靠它
+3.1 通用词	Ally	盟友	被关着的怪，救出来跟你打
+3.1 通用词	Trap	陷阱	踩到就中招，拆不掉
+3.1 通用词	Teleportation / Blink	传送 / 闪现	逃命神器
+3.2 药水 Potions（喝）	Potion of Life	生命药水	血上限 +10，满血回血，解异常；血少了再喝
+3.2 药水 Potions（喝）	Potion of Strength	力量药水	力量永久 +1，拿到就喝
+3.2 药水 Potions（喝）	Potion of Detect Magic	侦测魔法药水	看物品好坏：蓝 = 好，红 = 坏，横杠 = 中性
+3.2 药水 Potions（喝）	Potion of Fire Immunity	火焰免疫药水	暂时不怕火和岩浆，过岩浆前喝
+3.2 药水 Potions（喝）	Potion of Invisibility	隐形药水	暂时隐身，偷袭和逃命用
+3.2 药水 Potions（喝）	Potion of Levitation	浮空药水	飘起来，越过岩浆、深水、深坑和陷阱
+3.2 药水 Potions（喝）	Potion of Speed	疾行药水	暂时动作变快，打不过就靠它跑
+3.2 药水 Potions（喝）	Potion of Telepathy	心灵感应药水	暂时透视，隔墙也能看到怪
+3.2 药水 Potions（喝）	Potion of Caustic Gas	腐蚀毒气药水	别喝！扔出去放毒雾，当手雷用
+3.2 药水 Potions（喝）	Potion of Confusion	混乱药水	别喝！扔出去让怪晕头转向
+3.2 药水 Potions（喝）	Potion of Creeping Death	蔓延死亡药水	别喝！放出致命苔藓，会顺着路蔓延
+3.2 药水 Potions（喝）	Potion of Darkness	黑暗药水	别喝！喝了暂时看不见
+3.2 药水 Potions（喝）	Potion of Descent	下降药水	别乱喝！喝了直接掉到下一层
+3.2 药水 Potions（喝）	Potion of Hallucination	幻觉药水	完全没用，喝了看花眼，别碰
+3.2 药水 Potions（喝）	Potion of Incineration	燃烧药水	别在卷轴边喝！扔出去放火，烧障碍用
+3.2 药水 Potions（喝）	Potion of Paralysis	麻痹药水	别喝！扔出去放麻痹气，定住一群怪
+3.3 卷轴 Scrolls（读）	Scroll of Enchanting	附魔卷轴	全游戏最重要，永久强化一件装备，集中砸主力
+3.3 卷轴 Scrolls（读）	Scroll of Identify	鉴定卷轴	看清一件物品到底是啥，留给值钱的东西
+3.3 卷轴 Scrolls（读）	Scroll of Remove Curse	解除诅咒卷轴	一次解全身诅咒
+3.3 卷轴 Scrolls（读）	Scroll of Teleportation	传送卷轴	随机传送，逃命用
+3.3 卷轴 Scrolls（读）	Scroll of Magic Mapping	魔法地图卷轴	看清整层结构，找密室和宝库
+3.3 卷轴 Scrolls（读）	Scroll of Recharging	充能卷轴	给法杖和护符回充，不给魔杖
+3.3 卷轴 Scrolls（读）	Scroll of Protect Weapon	保护武器卷轴	武器防腐蚀，还能解武器上的咒
+3.3 卷轴 Scrolls（读）	Scroll of Protect Armor	保护防具卷轴	防具防腐蚀，还能解防具上的咒
+3.3 卷轴 Scrolls（读）	Scroll of Negation	否定卷轴	清除附近魔法状态，别在宝库里读
+3.3 卷轴 Scrolls（读）	Scroll of Discord	内讧卷轴	让附近怪自相残杀
+3.3 卷轴 Scrolls（读）	Scroll of Shattering	粉碎卷轴	打碎一片地形，开路用
+3.3 卷轴 Scrolls（读）	Scroll of Sanctuary	庇护所卷轴	在原地建个安全区
+3.3 卷轴 Scrolls（读）	Scroll of Summon Monsters	召唤怪物卷轴	招来一堆怪，别在战斗中读
+3.3 卷轴 Scrolls（读）	Scroll of Aggravate Monsters	激怒怪物卷轴	全层怪都来找你，别乱读
+3.4 魔杖 Wands（射，次数用完就没了）	Wand of Teleportation	传送魔杖	把目标传送走，赶走打不过的强怪
+3.4 魔杖 Wands（射，次数用完就没了）	Wand of Domination	支配魔杖	把打残的怪变成盟友，血越少成功率越高
+3.4 魔杖 Wands（射，次数用完就没了）	Wand of Empowerment	强化魔杖	给盟友加血加能力，盟友流核心
+3.4 魔杖 Wands（射，次数用完就没了）	Wand of Plenty	繁盛魔杖	复制目标，复制强化过的盟友
+3.4 魔杖 Wands（射，次数用完就没了）	Wand of Negation	否定魔杖	剥掉目标的魔法状态
+3.4 魔杖 Wands（射，次数用完就没了）	Wand of Polymorphism	变形魔杖	把怪变成别的怪，小心盟友变敌人
+3.4 魔杖 Wands（射，次数用完就没了）	Wand of Slowness	缓慢魔杖	让厉害的怪变慢
+3.4 魔杖 Wands（射，次数用完就没了）	Wand of Invisibility	隐形魔杖	让目标隐形，一般给盟友用
+3.4 魔杖 Wands（射，次数用完就没了）	Wand of Beckoning	牵引魔杖	把远处目标拉过来，还能招募笼子里的怪
+3.5 法杖 Staffs（可反复用，用空慢慢回充）	Staff of Firebolt	火球法杖	火焰伤害，还能点火烧草和障碍
+3.5 法杖 Staffs（可反复用，用空慢慢回充）	Staff of Lightning	闪电法杖	直线穿透伤害，走廊里一排怪一起电；魔像会反射
+3.5 法杖 Staffs（可反复用，用空慢慢回充）	Staff of Blinking	闪现法杖	短距离瞬移，逃命和过沟
+3.5 法杖 Staffs（可反复用，用空慢慢回充）	Staff of Conjuration	咒术法杖	召唤幽灵剑帮你打，还能挡路探路
+3.5 法杖 Staffs（可反复用，用空慢慢回充）	Staff of Healing	治疗法杖	给目标回血，盟友也能用
+3.5 法杖 Staffs（可反复用，用空慢慢回充）	Staff of Haste	加速法杖	让目标变快，一般给盟友用
+3.5 法杖 Staffs（可反复用，用空慢慢回充）	Staff of Protection	保护法杖	给目标加护盾，盟友也能用
+3.5 法杖 Staffs（可反复用，用空慢慢回充）	Staff of Poison	毒法杖	让目标中毒，风筝着打
+3.5 法杖 Staffs（可反复用，用空慢慢回充）	Staff of Discord	内讧法杖	让怪自相残杀
+3.5 法杖 Staffs（可反复用，用空慢慢回充）	Staff of Entrancement	迷惑法杖	让怪跟你走，暂时听你的
+3.5 法杖 Staffs（可反复用，用空慢慢回充）	Staff of Obstruction	阻碍法杖	造水晶墙挡路，配合挖掘法杖开路
+3.5 法杖 Staffs（可反复用，用空慢慢回充）	Staff of Tunneling	挖掘法杖	打通墙壁，开新路
+3.6 戒指 Rings（戴，最多同时戴 2 个）	Ring of Regeneration	再生戒指	回血变快，站着不动回血流核心
+3.6 戒指 Rings（戴，最多同时戴 2 个）	Ring of Stealth	潜行戒指	怪更难发现你，偷袭流必备
+3.6 戒指 Rings（戴，最多同时戴 2 个）	Ring of Awareness	警觉戒指	更容易发现陷阱和隐藏危险
+3.6 戒指 Rings（戴，最多同时戴 2 个）	Ring of Wisdom	智慧戒指	法杖回充变快，法师流必备
+3.6 戒指 Rings（戴，最多同时戴 2 个）	Ring of Reaping	收割戒指	近战伤害加速法杖和护符回充
+3.6 戒指 Rings（戴，最多同时戴 2 个）	Ring of Transference	汲取戒指	近战伤害回血
+3.6 戒指 Rings（戴，最多同时戴 2 个）	Ring of Clairvoyance	千里眼戒指	透视，看到视野外的地图信息
+3.6 戒指 Rings（戴，最多同时戴 2 个）	Ring of Light	光明戒指	照亮更大范围，但更容易被怪发现
+3.7 护符 Charms（主动用，用完等冷却）	Charm of Teleportation	传送护符	可反复用的传送，逃命神器
+3.7 护符 Charms（主动用，用完等冷却）	Charm of Health	生命护符	可反复用的回血，+5 时一次回满
+3.7 护符 Charms（主动用，用完等冷却）	Charm of Invisibility	隐形护符	可反复用的隐身，偷袭窗口
+3.7 护符 Charms（主动用，用完等冷却）	Charm of Haste	加速护符	可反复用的加速
+3.7 护符 Charms（主动用，用完等冷却）	Charm of Protection	保护护符	造个吸收伤害的盾
+3.7 护符 Charms（主动用，用完等冷却）	Charm of Fire Immunity	火焰免疫护符	暂时不怕火和岩浆
+3.7 护符 Charms（主动用，用完等冷却）	Charm of Levitation	浮空护符	可反复用的浮空
+3.7 护符 Charms（主动用，用完等冷却）	Charm of Negation	否定护符	清除周围魔法效果
+3.7 护符 Charms（主动用，用完等冷却）	Charm of Recharging	充能护符	瞬间回满所有法杖
+3.7 护符 Charms（主动用，用完等冷却）	Charm of Shattering	粉碎护符	打碎地形，开路
+3.7 护符 Charms（主动用，用完等冷却）	Charm of Telepathy	心灵感应护符	透视，看怪位置
+3.7 护符 Charms（主动用，用完等冷却）	Charm of Guardian	守护护符	召唤一个守护灵帮你挡
+3.8 武器 Weapons（名字一直是明着写的）	Dagger	匕首	轻，偷袭伤害翻倍，潜行流首选
+3.8 武器 Weapons（名字一直是明着写的）	Sword	剑	中规中矩，单体伤害
+3.8 武器 Weapons（名字一直是明着写的）	Broadsword	阔剑	重剑，伤害高
+3.8 武器 Weapons（名字一直是明着写的）	Spear	长矛	打一排两个怪
+3.8 武器 Weapons（名字一直是明着写的）	War Pike	战矛	重型长矛，同样打一排
+3.8 武器 Weapons（名字一直是明着写的）	Axe	战斧	打周围一圈怪
+3.8 武器 Weapons（名字一直是明着写的）	War Axe	巨斧	重型战斧，同样打一圈
+3.8 武器 Weapons（名字一直是明着写的）	Mace	钉头锤	伤害高，打完要缓一回合
+3.8 武器 Weapons（名字一直是明着写的）	War Hammer	战争巨锤	单发伤害最高，也最慢
+3.8 武器 Weapons（名字一直是明着写的）	Whip	鞭子	隔五格打，不用贴身
+3.8 武器 Weapons（名字一直是明着写的）	Rapier	细剑	一回合打两下，还能隔一格突刺
+3.8 武器 Weapons（名字一直是明着写的）	Flail	链枷	走过去顺手打一下
+3.8 武器 Weapons（名字一直是明着写的）	Darts	飞镖	扔的，引怪和探陷阱用
+3.8 武器 Weapons（名字一直是明着写的）	Incendiary Darts	燃烧飞镖	扔了着火，点火用
+3.8 武器 Weapons（名字一直是明着写的）	Javelins	标枪	扔的，伤害比飞镖高
+3.9 防具 Armor	Leather	皮甲	最轻，3 防，适合潜行
+3.9 防具 Armor	Scale Mail	鳞甲	4 防
+3.9 防具 Armor	Chain Mail	锁子甲	5 防
+3.9 防具 Armor	Banded Mail	环甲	7 防
+3.9 防具 Armor	Splint Mail	板条甲	9 防
+3.9 防具 Armor	Plate Armor	板甲	最硬，11 防，要 19 力量
+3.10 武器 / 防具符文 Runics（带符文的装备有额外效果）	Confusion（武器）	混乱	打中有几率让怪混乱
+3.10 武器 / 防具符文 Runics（带符文的装备有额外效果）	Force（武器）	击退	把怪打飞，撞墙撞怪都掉血
+3.10 武器 / 防具符文 Runics（带符文的装备有额外效果）	Multiplicity（武器）	繁殖	造出武器的幽灵复制体一起打
+3.10 武器 / 防具符文 Runics（带符文的装备有额外效果）	Paralysis（武器）	麻痹	打中有几率定住怪，接上就是三倍伤害
+3.10 武器 / 防具符文 Runics（带符文的装备有额外效果）	Quietus（武器）	斩杀	有几率直接秒杀，连武器免疫的怪都能杀
+3.10 武器 / 防具符文 Runics（带符文的装备有额外效果）	Slaying（武器）	屠戮	对某一类怪一击必杀（看后面写的是哪类）
+3.10 武器 / 防具符文 Runics（带符文的装备有额外效果）	Slowing（武器）	减速	打中让怪变慢
+3.10 武器 / 防具符文 Runics（带符文的装备有额外效果）	Speed（武器）	疾速	打中有几率白送你一回合
+3.10 武器 / 防具符文 Runics（带符文的装备有额外效果）	Mercy（武器，诅咒）	仁慈	坏符文：打怪会给怪回血
+3.10 武器 / 防具符文 Runics（带符文的装备有额外效果）	Plenty（武器，诅咒）	繁盛	坏符文：打怪会复制怪
+3.10 武器 / 防具符文 Runics（带符文的装备有额外效果）	Absorption（防具）	吸收	直接减掉一部分受到的伤害
+3.10 武器 / 防具符文 Runics（带符文的装备有额外效果）	Dampening（防具）	减震	防爆炸冲击，不防烧伤
+3.10 武器 / 防具符文 Runics（带符文的装备有额外效果）	Immunity（防具）	免疫	对某一类怪的攻击完全免疫
+3.10 武器 / 防具符文 Runics（带符文的装备有额外效果）	Multiplicity（防具）	繁殖	被打中时造出你的复制体帮忙
+3.10 武器 / 防具符文 Runics（带符文的装备有额外效果）	Mutuality（防具）	分担	把受到的伤害分给旁边的怪
+3.10 武器 / 防具符文 Runics（带符文的装备有额外效果）	Reflection（防具）	反射	有几率把射来的法术弹回去
+3.10 武器 / 防具符文 Runics（带符文的装备有额外效果）	Reprisal（防具）	反击	把一部分受到的伤害反弹给攻击者
+3.10 武器 / 防具符文 Runics（带符文的装备有额外效果）	Respiration（防具）	呼吸	不怕毒气和蒸汽
+3.10 武器 / 防具符文 Runics（带符文的装备有额外效果）	Burden（防具，诅咒）	负重	坏符文：力量需求会越来越高
+3.10 武器 / 防具符文 Runics（带符文的装备有额外效果）	Immolation（防具，诅咒）	自焚	坏符文：时不时把周围点着
+3.10 武器 / 防具符文 Runics（带符文的装备有额外效果）	Vulnerability（防具，诅咒）	脆弱	坏符文：受到的伤害变多
+3.11 怪物 Monsters（括号里是大概从几层开始出现）	Rat	老鼠	1 层，最弱的怪
+3.11 怪物 Monsters（括号里是大概从几层开始出现）	Kobold	狗头人	1 层，弱
+3.11 怪物 Monsters（括号里是大概从几层开始出现）	Jackal	豺	1 层，跑得快
+3.11 怪物 Monsters（括号里是大概从几层开始出现）	Goblin	哥布林	1 层，成群出现
+3.11 怪物 Monsters（括号里是大概从几层开始出现）	Goblin Conjurer	哥布林术士	3 层，会放法术
+3.11 怪物 Monsters（括号里是大概从几层开始出现）	Goblin Mystic	哥布林秘术师	6 层，会放法术
+3.11 怪物 Monsters（括号里是大概从几层开始出现）	Goblin Warlord	哥布林督军	2 层，哥布林窝的老大
+3.11 怪物 Monsters（括号里是大概从几层开始出现）	Goblin Totem	哥布林图腾	2 层，不动，会给周围怪加速和放电
+3.11 怪物 Monsters（括号里是大概从几层开始出现）	Eel	鳗鱼	2 层，只在深水里，小心被拖下水
+3.11 怪物 Monsters（括号里是大概从几层开始出现）	Monkey	猴子	2 层，会偷东西
+3.11 怪物 Monsters（括号里是大概从几层开始出现）	Bloat	毒气球	2 层，死了放毒气，远程打或用火烧
+3.11 怪物 Monsters（括号里是大概从几层开始出现）	Pit Bloat	深坑毒气球	2 层，和毒气球差不多
+3.11 怪物 Monsters（括号里是大概从几层开始出现）	Explosive Bloat	爆炸毒气球	10 层，死了会爆炸
+3.11 怪物 Monsters（括号里是大概从几层开始出现）	Pink Jelly	粉史莱姆	4 层，被打会分裂成两个
+3.11 怪物 Monsters（括号里是大概从几层开始出现）	Black Jelly	黑史莱姆	5 层，也会分裂
+3.11 怪物 Monsters（括号里是大概从几层开始出现）	Acidic Jelly	酸性史莱姆	14 层，腐蚀装备
+3.11 怪物 Monsters（括号里是大概从几层开始出现）	Toad	蟾蜍	4 层，碰了会致幻
+3.11 怪物 Monsters（括号里是大概从几层开始出现）	Vampire Bat	吸血蝙蝠	6 层，吸血
+3.11 怪物 Monsters（括号里是大概从几层开始出现）	Acid Mound	酸液堆	6 层，腐蚀武器附魔，别拿主力武器打
+3.11 怪物 Monsters（括号里是大概从几层开始出现）	Centipede	蜈蚣	7 层，伤害高
+3.11 怪物 Monsters（括号里是大概从几层开始出现）	Ogre	食人魔	6 层，血厚伤害高
+3.11 怪物 Monsters（括号里是大概从几层开始出现）	Ogre Totem	食人魔图腾	12 层，不动，给周围食人魔加状态
+3.11 怪物 Monsters（括号里是大概从几层开始出现）	Ogre Shaman	食人魔萨满	14 层，会放法术
+3.11 怪物 Monsters（括号里是大概从几层开始出现）	Bog Monster	沼泽怪	7 层，沼泽里出没
+3.11 怪物 Monsters（括号里是大概从几层开始出现）	Spider	蜘蛛	9 层，毒
+3.11 怪物 Monsters（括号里是大概从几层开始出现）	Will-o-the-wisp	鬼火	10 层，飞来飞去，会点火
+3.11 怪物 Monsters（括号里是大概从几层开始出现）	Wraith	亡魂	10 层，穿墙
+3.11 怪物 Monsters（括号里是大概从几层开始出现）	Zombie	僵尸	11 层，血厚，慢
+3.11 怪物 Monsters（括号里是大概从几层开始出现）	Troll	巨魔	12 层，血厚伤害高
+3.11 怪物 Monsters（括号里是大概从几层开始出现）	Naga	娜迦	12 层，范围攻击，别站一排
+3.11 怪物 Monsters（括号里是大概从几层开始出现）	Salamander	火蜥蜴	13 层，喷火
+3.11 怪物 Monsters（括号里是大概从几层开始出现）	Dar Blademaster	达尔剑圣	10 层，剑很快
+3.11 怪物 Monsters（括号里是大概从几层开始出现）	Dar Priestess	达尔祭司	15 层，会治疗别的怪
+3.11 怪物 Monsters（括号里是大概从几层开始出现）	Dar Battlemage	达尔战斗法师	18 层，法术伤害高
+3.11 怪物 Monsters（括号里是大概从几层开始出现）	Centaur	半人马	14 层，远程射箭
+3.11 怪物 Monsters（括号里是大概从几层开始出现）	Kraken	海怪	12 层，深水里，触手抓人
+3.11 怪物 Monsters（括号里是大概从几层开始出现）	Lich	巫妖	深层，法术很强
+3.11 怪物 Monsters（括号里是大概从几层开始出现）	Pixie	小妖精	14 层，速度快
+3.11 怪物 Monsters（括号里是大概从几层开始出现）	Phantom	幻影	16 层，穿墙，伤害高
+3.11 怪物 Monsters（括号里是大概从几层开始出现）	Imp	小鬼	17 层，会瞬移
+3.11 怪物 Monsters（括号里是大概从几层开始出现）	Fury	复仇女神	18 层，速度快
+3.11 怪物 Monsters（括号里是大概从几层开始出现）	Revenant	亡魂武士	19 层，血厚
+3.11 怪物 Monsters（括号里是大概从几层开始出现）	Tentacle Horror	触手怪	22 层，伤害极高
+3.11 怪物 Monsters（括号里是大概从几层开始出现）	Golem	魔像	21 层，会反射闪电，别用电系打
+3.11 怪物 Monsters（括号里是大概从几层开始出现）	Dragon	龙	24 层，喷火，血厚
+3.11 怪物 Monsters（括号里是大概从几层开始出现）	Vampire	吸血鬼	10 层，吸血
+3.11 怪物 Monsters（括号里是大概从几层开始出现）	Flamedancer	火焰舞者	10 层，玩火的
+3.11 怪物 Monsters（括号里是大概从几层开始出现）	Mirrored Totem	镜像图腾	会反射法术，别直接用法术打
+3.11 怪物 Monsters（括号里是大概从几层开始出现）	Sentinel	哨兵	不动，远程打你
+3.11 怪物 Monsters（括号里是大概从几层开始出现）	Turret	炮塔	不动，箭 / 火 / 酸 / 飞镖轮着打你
+3.11 怪物 Monsters（括号里是大概从几层开始出现）	Underworm	地底虫	从地底钻出来
+3.11 怪物 Monsters（括号里是大概从几层开始出现）	Spectral Blade	幽灵剑	咒术法杖召唤的友军，不是怪
+3.11 怪物 Monsters（括号里是大概从几层开始出现）	Warden of Yendor	护符守卫	拿了护符后出现，打不死，只管跑
+3.11 怪物 Monsters（括号里是大概从几层开始出现）	Unicorn	独角兽	稀有，会瞬移
+3.11 怪物 Monsters（括号里是大概从几层开始出现）	Ifrit	火魔	稀有，玩火的
+3.11 怪物 Monsters（括号里是大概从几层开始出现）	Phoenix	凤凰	稀有，死了会复活
+3.12 其他关键物	Amulet of Yendor	耶诺德护符	26 层的通关道具，拿到就往回跑
+3.12 其他关键物	Lumenstone	光石	26 层之后才有，纯加分，不用专门拿
+3.12 其他关键物	Gold	金币	只算分，没处花
+3.12 其他关键物	Food / Ration	食物 / 干粮	不吃会饿死，省着吃
+3.12 其他关键物	Key / Door Key	钥匙 / 门钥匙	开宝库门、笼子、机关，一把钥匙只开一把锁
+3.12 其他关键物	Bloodwort	血wort	红雾里站着回血，别浪费药水
+3.12 其他关键物	Vault	宝库	上锁的奖励房间，奖励常决定你这局走什么流派
+3.12 其他关键物	Altar	祭坛	复活祭坛能复活盟友（一次），转换祭坛能转移附魔
+3.12 其他关键物	Lever	拉杆	拉一下开机关 / 开门
+3.12 其他关键物	Pressure Plate	压力板	踩到触发陷阱或机关，先扔东西探路
+3.12 其他关键物	Stairs	楼梯	上 / 下一层
+3.12 其他关键物	Crystal Ball	水晶球	传奇盟友房间的开关，别乱动

@@ -1,0 +1,735 @@
+id	source	files	category	reason	in_windows_build	occurrences	zh	notes
+S1578	"
+Depth %i: Failed to build a machine; gave up after 10 unsuccessful attempts to find a suitable blueprint and/or location."	src/brogue/Architect.c:1025	message	game message	yes	1	"
+第 %i 层：建造机关失败；尝试 10 次未找到合适的蓝图或位置。"	新定术语：机关（machine）、蓝图（blueprint）
+S1579	"
+Depth %i: Failed to build a machine; requested blueprint %i:%s and location did not work."	src/brogue/Architect.c:1028	message	game message	yes	1	"
+第 %i 层：建造机关失败；蓝图 %i:%s 与位置不匹配。"	
+S1580	"
+Depth %i: Failed to build a machine because no suitable blueprints were available."	src/brogue/Architect.c:1051	message	game message	yes	1	"
+第 %i 层：建造机关失败；没有可用蓝图。"	
+S1581	"
+Depth %i: Failed to build a machine; there was no eligible door candidate for the chosen room machine from blueprint %i:%s."	src/brogue/Architect.c:1107	message	game message	yes	1	"
+第 %i 层：建造机关失败；蓝图 %i:%s 的房间机关没有合适的门。"	新定术语：门机关（door machine）
+S1582	"
+Depth %i: ERROR: Attempted to build a door machine from blueprint %i:%s without a location being provided."	src/brogue/Architect.c:1127	message	game message	yes	1	"
+第 %i 层：错误：尝试在未提供位置的情况下用蓝图 %i:%s 建造门机关。"	
+S1583	"
+Depth %i: Failed to build a door machine from blueprint %i:%s; not enough room."	src/brogue/Architect.c:1138	message	game message	yes	1	"
+第 %i 层：用蓝图 %i:%s 建造门机关失败；空间不足。"	
+S1584	Showing visibility.	src/brogue/Architect.c:1356	message	game message	yes	1	正在显示可见性。	
+S1585	Indicating: Occupied (red); Candidates (green); Interior (blue).	src/brogue/Architect.c:1384	message	game message	yes	1	图示：已占用（红）；候选（绿）；内部（蓝）。	
+S1586	"
+Depth %i: Failed to place blueprint %i:%s because it requires an adoptive machine and we couldn't place one."	src/brogue/Architect.c:1576	message	game message	yes	1	"
+第 %i 层：放置蓝图 %i:%s 失败；它需要一个附属机关，但无法放置。"	新定术语：附属机关（adoptive machine）
+S1587	"
+Depth %i: Failed to place blueprint %i:%s because of feature %i; needed %i instances but got only %i."	src/brogue/Architect.c:1678	message	game message	yes	1	"
+第 %i 层：放置蓝图 %i:%s 失败；特性 %i 需要 %i 个实例，只得到 %i 个。"	
+S1588	"
+Depth %i: Built a machine from blueprint %i:%s with an origin at (%i, %i)."	src/brogue/Architect.c:1713	message	game message	yes	1	"
+第 %i 层：用蓝图 %i:%s 建成机关，起点（%i，%i）。"	
+S1589	Dungeon feature added.	src/brogue/Architect.c:1819	message	game message	yes	1	已添加地牢特性。	
+S1590	Terrain added.	src/brogue/Architect.c:1839	message	game message	yes	1	已添加地形。	
+S1591	ffffffttt	src/brogue/Architect.c:1982	message	game message	yes	1		调试用地形编码串，不译
+S1592	ffffttttt	src/brogue/Architect.c:1982, src/brogue/Architect.c:2651	message	game message	yes	2		调试用地形编码串，不译
+S1593	Generating this room:	src/brogue/Architect.c:2391	message	game message	yes	1	正在生成该房间：	
+S1594	Added room.	src/brogue/Architect.c:2414	message	game message	yes	1	已添加房间。	
+S1595	First room placed:	src/brogue/Architect.c:2470	message	game message	yes	1	已放置第一个房间：	
+S1596	ffffftttt	src/brogue/Architect.c:2651	message	game message	yes	1		调试用地形编码串，不译
+S1597	Added a lake location.	src/brogue/Architect.c:2680	message	game message	yes	1	已添加湖泊位置。	
+S1598	Lake filled.	src/brogue/Architect.c:2726	message	game message	yes	1	湖泊已填充。	
+S1599	"
+
+
+Digging dungeon level %i:
+"	src/brogue/Architect.c:2888	message	game message	yes	1	"
+
+
+正在挖掘地牢第 %i 层：
+"	
+S1600	Carved into the granite:	src/brogue/Architect.c:2913	message	game message	yes	1	已在花岗岩中开凿：	
+S1601	Diagonal openings removed.	src/brogue/Architect.c:2940	message	game message	yes	1	已移除斜向开口。	
+S1602	Machines added.	src/brogue/Architect.c:2948	message	game message	yes	1	已添加机关。	
+S1603	Lake boundaries cleaned up.	src/brogue/Architect.c:2959	message	game message	yes	1	已清理湖泊边界。	
+S1604	Bridges added.	src/brogue/Architect.c:2967	message	game message	yes	1	已添加桥梁。	
+S1605	Finishing touches added. Level has been generated.	src/brogue/Architect.c:2978	message	game message	yes	1	已完成收尾。本层已生成。	
+S1606	Stair location candidates:	src/brogue/Architect.c:3703	message	game message	yes	1	楼梯位置候选：	
+S1607	Added secondary connections:	src/brogue/Architect.c:391	message	game message	yes	1	已添加次级连接：	
+S1608	Orphan detected:	src/brogue/Architect.c:785	message	game message	yes	1	发现孤立房间：	新定术语：孤立房间（orphan，指未连通的房间）
+S1609	Orphan connecting:	src/brogue/Architect.c:828	message	game message	yes	1	正在连接孤立房间：	
+S1610	%s seizes %s!	src/brogue/Combat.c:1090	message	game message	yes	1	%s抓住了%s！	
+S1611	your legs	src/brogue/Combat.c:1090	message	game message	yes	1	你的腿	
+S1612	 but %s no damage	src/brogue/Combat.c:1141	message	game message	yes	1	，但%s未造成伤害	
+S1613	do	src/brogue/Combat.c:1141	message	game message	yes	1		英文助动词（you do），中文无对应，留空
+S1614	does	src/brogue/Combat.c:1141	message	game message	yes	1		英文助动词（it does），中文无对应，留空
+S1615	 with a vicious lunge attack	src/brogue/Combat.c:1146	message	game message	yes	1	，以凶狠的突刺攻击	新定术语：突刺（lunge attack）
+S1616	 while $HESHE %s paralyzed	src/brogue/Combat.c:1148	message	game message	yes	1	，而%s处于麻痹状态	$代词占位已按中文习惯略去
+S1617	is	src/brogue/Combat.c:1148, src/brogue/Items.c:1951, src/brogue/Items.c:6432, src/brogue/Movement.c:274, src/brogue/Movement.c:375 (+2 more)	message	game message	yes	7		英文系动词，中文无对应，留空
+S1618	are	src/brogue/Combat.c:1148, src/brogue/Items.c:1951, src/brogue/Items.c:6432, src/brogue/Movement.c:274, src/brogue/Movement.c:377 (+1 more)	message	game message	yes	6		英文系动词，中文无对应，留空
+S1619	 in $HISHER sleep	src/brogue/Combat.c:1150	message	game message	yes	1	在睡梦中	
+S1620	, catching $HIMHER unaware	src/brogue/Combat.c:1152	message	game message	yes	1	，趁其不备	
+S1621	 while %s dangle%s helplessly	src/brogue/Combat.c:1154	message	game message	yes	1	，%s%s无助地悬着	第二个 %s 为复数 s（skip，未译）；若 s 译空则为“悬着”
+S1622	it	src/brogue/Combat.c:1155, src/brogue/Items.c:1945, src/brogue/Items.c:1954, src/brogue/Items.c:1993, src/brogue/Monsters.c:442 (+1 more)	message	game message	yes	6	它	
+S1623	$HESHE	src/brogue/Combat.c:1155, src/brogue/Monsters.c:442	message	game message	yes	2		不译：代词替换表的查找键，必须保留英文原样；替换为空串会破坏 resolvePronounEscapes（查不到 $ 标记）。
+S1624	%s %s %s%s	src/brogue/Combat.c:1167, src/brogue/Combat.c:1172, src/brogue/Combat.c:1200	message	game message	yes	3	%s%s%s%s	纯格式模板：中文词间不用空格，译文去掉 %s 间的空格（格式符数量不变）；句末句点保留。
+S1625	dispatched	src/brogue/Combat.c:1168	message	game message	yes	1	击杀	
+S1626	destroyed	src/brogue/Combat.c:1168, src/brogue/Combat.c:1174, src/brogue/Items.c:6055	message	game message	yes	3	摧毁	
+S1627	defeated	src/brogue/Combat.c:1174	message	game message	yes	1	击败	
+S1628	you hear something get destroyed in combat	src/brogue/Combat.c:1180	message	game message	yes	1	你听到战斗中有什么东西被摧毁了	
+S1629	you hear something die in combat	src/brogue/Combat.c:1182	message	game message	yes	1	你听到战斗中有什么东西死了	
+S1630	you hear combat in the distance	src/brogue/Combat.c:1204, src/brogue/Combat.c:1264	message	game message	yes	2	你听到远处有战斗声	
+S1631	%s missed %s	src/brogue/Combat.c:1267	message	game message	yes	1	%s没打中%s	
+S1632	Drained by a cursed ring	src/brogue/Combat.c:1585	message	game message	yes	1	被诅咒的戒指吸干了	
+S1633	scalding poison fills your veins	src/brogue/Combat.c:1619	message	game message	yes	1	滚烫的毒液灌满你的血管	
+S1634	you feel a sense of loss.	src/brogue/Combat.c:1694	message	game message	yes	1	你感到一阵失落。	
+S1635	%s appears	src/brogue/Combat.c:1727	message	game message	yes	1	%s出现了	
+S1636	%s splits in two!	src/brogue/Combat.c:303	message	game message	yes	1	%s一分为二！	
+S1637	your %s weakens!	src/brogue/Combat.c:406, src/brogue/Combat.c:1253	message	game message	yes	2	你的%s变弱了！	
+S1638	you begin to hallucinate	src/brogue/Combat.c:412	message	game message	yes	1	你开始产生幻觉	
+S1639	%s stole %s!	src/brogue/Combat.c:474	message	game message	yes	1	%s偷走了%s！	
+S1640	you launch %s backward with the force of your blow	src/brogue/Combat.c:515	message	game message	yes	1	你一击将%s打飞出去	
+S1641	%s %s on impact with %s	src/brogue/Combat.c:542	message	game message	yes	1	%s%s，撞在%s上。	
+S1642	dies	src/brogue/Combat.c:544, src/brogue/Combat.c:572, src/brogue/Combat.c:660, src/brogue/Combat.c:901	message	game message	yes	4	死了	
+S1643	is destroyed	src/brogue/Combat.c:544, src/brogue/Combat.c:572, src/brogue/Combat.c:901	message	game message	yes	3	被摧毁了	
+S1644	%s slams against %s	src/brogue/Combat.c:553	message	game message	yes	1	%s猛撞在%s上	
+S1645	%s %s%s when %s slams into $HIMHER	src/brogue/Combat.c:569	message	game message	yes	1	%s%s%s，%s撞上了。	
+S1646	also 	src/brogue/Combat.c:571, src/brogue/Items.c:2064	message	game message	yes	2	也	
+S1647	your %s trembles and time freezes for a moment	src/brogue/Combat.c:648	message	game message	yes	1	你的%s颤动了一下，时间仿佛静止了一瞬	
+S1648	%s suddenly %s	src/brogue/Combat.c:658	message	game message	yes	1	%s突然%s	
+S1649	shatters	src/brogue/Combat.c:660	message	game message	yes	1	碎裂了	
+S1650	%s is frozen in place	src/brogue/Combat.c:670	message	game message	yes	1	%s僵在原地	
+S1651	Your %s emits a flash of light, and %sspectral duplicate%s appear%s!	src/brogue/Combat.c:677	message	game message	yes	1	你的%s闪过一道光，%s幽灵复制体%s出现了%s！	其中 %s 为 a/s（skip，未译）；若 a/s 译空则通顺
+S1652	spectral %s	src/brogue/Combat.c:714, src/brogue/Combat.c:862	message	game message	yes	2	幽灵%s	
+S1653	spectral sword	src/brogue/Combat.c:718, src/brogue/Globals.c:1139	message	game message	yes	2	幽灵剑	
+S1654	spectral hammer	src/brogue/Combat.c:721	message	game message	yes	1	幽灵锤	
+S1655	spectral pike	src/brogue/Combat.c:724	message	game message	yes	1	幽灵矛	
+S1656	spectral axe	src/brogue/Combat.c:727	message	game message	yes	1	幽灵斧	
+S1657	spectral weapon	src/brogue/Combat.c:730	message	game message	yes	1	幽灵武器	
+S1658	%s slows down	src/brogue/Combat.c:745	message	game message	yes	1	%s慢了下来	
+S1659	%s looks very confused	src/brogue/Combat.c:755	message	game message	yes	1	%s看起来非常困惑	
+S1660	hits	src/brogue/Combat.c:792, src/brogue/Globals.c:1207, src/brogue/Globals.c:1234, src/brogue/Globals.c:1249, src/brogue/Globals.c:1288 (+3 more)	message	game message	yes	8	击中	
+S1661	punch	src/brogue/Combat.c:797	message	game message	yes	1	拳击	
+S1662	spectral clone	src/brogue/Combat.c:864	message	game message	yes	1	幽灵复制体	
+S1663	Your %s flashes, and spectral images of %s appear!	src/brogue/Combat.c:871	message	game message	yes	1	你的%s一闪，%s的幽灵影像出现了！	
+S1664	%s %s	src/brogue/Combat.c:901, src/brogue/Combat.c:1677, src/brogue/Monsters.c:1040, src/brogue/Monsters.c:2761	message	game message	yes	4	%s%s	纯格式模板：中文词间不用空格，译文去掉 %s 间的空格（格式符数量不变）；句末句点保留。
+S1665	Your %s pulses, and the damage is shared with %s!	src/brogue/Combat.c:910	message	game message	yes	1	你的%s脉动了一下，伤害分摊给了%s！	
+S1666	the other adjacent enemies	src/brogue/Combat.c:912	message	game message	yes	1	周围的其他敌人	
+S1667	your %s pulses and absorbs the blow!	src/brogue/Combat.c:924	message	game message	yes	1	你的%s脉动了一下，吸收了这次攻击！	
+S1668	your %s pulses and %s drops dead!	src/brogue/Combat.c:933	message	game message	yes	1	你的%s脉动了一下，%s当场毙命！	
+S1669	your %s pulses and %s shudders in pain!	src/brogue/Combat.c:939	message	game message	yes	1	你的%s脉动了一下，%s痛苦地颤抖！	
+S1670	your %s suddenly feels heavier!	src/brogue/Combat.c:954	message	game message	yes	1	你的%s突然变重了！	
+S1671	your %s pulses and you are wracked with pain!	src/brogue/Combat.c:962	message	game message	yes	1	你的%s脉动了一下，你痛得浑身抽搐！	
+S1672	flames suddenly explode out of your %s!	src/brogue/Combat.c:968	message	game message	yes	1	火焰突然从你的%s中爆出！	
+S1673	you are now familiar enough with your weapon to identify it.	src/brogue/Combat.c:992	message	game message	yes	1	你对武器已足够熟悉，辨认出了它。	
+S1674	%s %s.	src/brogue/Combat.c:994, src/brogue/Items.c:1305, src/brogue/Items.c:7009, src/brogue/Time.c:1798	message	game message	yes	4	%s%s.	纯格式模板：中文词间不用空格，译文去掉 %s 间的空格（格式符数量不变）；句末句点保留。
+S1675	it is	src/brogue/Combat.c:994, src/brogue/Time.c:1798	message	game message	yes	2	这是	
+S1676	they are	src/brogue/Combat.c:994, src/brogue/Time.c:1798	message	game message	yes	2	这些是	
+S1677	%i: 	src/brogue/Light.c:40	message	game message	yes	1		纯格式串不译
+S1678	"
+#%lu, %ld to %ld: %ld"	src/brogue/Math.c:153	message	game message	yes	1		调试日志格式串，不译
+S1679	%s incants darkly!	src/brogue/Monsters.c:1042	message	game message	yes	1	%s低声吟咒！	
+S1680	you break free!	src/brogue/Monsters.c:1140, src/brogue/Movement.c:1156	message	game message	yes	2	你挣脱了！	
+S1681	%s burns %s.	src/brogue/Monsters.c:1880	message	game message	yes	1	%s被烧%s。	
+S1682	to death	src/brogue/Monsters.c:1882	message	game message	yes	1	死了	
+S1683	up	src/brogue/Monsters.c:1882, src/brogue/Recordings.c:1382	message	game message	yes	2	光了	一词两用：此处按“烧光了”译；录像按键名 up 会显示为“光了”，待拆分
+S1684	%s dissipates into thin air.	src/brogue/Monsters.c:1900	message	game message	yes	1	%s消散在空气中。	
+S1685	%s dies of poison.	src/brogue/Monsters.c:1913	message	game message	yes	1	%s毒发身亡。	
+S1686	ERROR! Bad perimeter coordinate request!	src/brogue/Monsters.c:2282	message	game message	yes	1	错误！周界坐标请求无效！	
+S1687	%s blinks	src/brogue/Monsters.c:2352	message	game message	yes	1	%s闪现	
+S1688	your 	src/brogue/Monsters.c:274	message	game message	yes	1	你的	
+S1689	something	src/brogue/Monsters.c:279	message	game message	yes	1	某个东西	
+S1690	%s begins %s the fallen %s.	src/brogue/Monsters.c:3216	message	game message	yes	1	%s开始%s倒下的%s。	
+S1691	%s finished %s the %s.	src/brogue/Monsters.c:3286	message	game message	yes	1	%s已%s完倒下的%s。	
+S1692	%s %s!	src/brogue/Monsters.c:3289	message	game message	yes	1	%s%s！	
+S1693	%s now %s!	src/brogue/Monsters.c:3291, src/brogue/Monsters.c:3293	message	game message	yes	2	%s现在%s！	
+S1694	"
+     A wand of domination will have no effect on objects like %s."	src/brogue/Monsters.c:4225	message	game message	yes	1	"
+     支配魔杖对%s这类东西无效。"	
+S1695	"
+     A wand of domination will not affect %s."	src/brogue/Monsters.c:4228	message	game message	yes	1	"
+     支配魔杖对%s无效。"	
+S1696	"
+     A wand of domination will fail at %s current health level."	src/brogue/Monsters.c:4231	message	game message	yes	1	"
+     在%s当前血量下，支配魔杖会失败。"	
+S1697	"
+     A wand of domination will always succeed at %s current health level."	src/brogue/Monsters.c:4234	message	game message	yes	1	"
+     在%s当前血量下，支配魔杖必定成功。"	
+S1698	"
+     A wand of domination will have a %i%% chance of success at %s current health level."	src/brogue/Monsters.c:4237	message	game message	yes	1	"
+     在%s当前血量下，支配魔杖有 %i%% 的成功率。"	
+S1699	has a rare mutation	src/brogue/Monsters.c:4292	message	game message	yes	1	有罕见变异	
+S1700	&attacks quickly	src/brogue/Monsters.c:4299	message	game message	yes	1	&攻击迅速	
+S1701	&attacks slowly	src/brogue/Monsters.c:4301	message	game message	yes	1	&攻击缓慢	
+S1702	&moves quickly	src/brogue/Monsters.c:4309	message	game message	yes	1	&移动迅速	
+S1703	&moves slowly	src/brogue/Monsters.c:4311	message	game message	yes	1	&移动缓慢	
+S1704	&does not regenerate	src/brogue/Monsters.c:4317	message	game message	yes	1	&不会再生	
+S1705	&regenerates quickly	src/brogue/Monsters.c:4319	message	game message	yes	1	&再生迅速	
+S1706	"
+     Your %s (%c) will not harm %s."	src/brogue/Monsters.c:4389	message	game message	yes	1	"
+     你的%s（%c）伤不了%s。"	
+S1707	"
+     Your %s (%c) will %s %s in one hit."	src/brogue/Monsters.c:4396	message	game message	yes	1	"
+     你的%s（%c）一击就能%s%s。"	
+S1708	destroy	src/brogue/Monsters.c:4399, src/brogue/Monsters.c:4707	message	game message	yes	2	摧毁	
+S1709	kill	src/brogue/Monsters.c:4399, src/brogue/Monsters.c:4707	message	game message	yes	2	杀死	
+S1710	"
+     Your %s (%c) will hit %s for between %i%% and %i%% of $HISHER current health."	src/brogue/Monsters.c:4402	message	game message	yes	1	"
+     你的%s（%c）击中%s，可造成其当前血量的 %i%% 至 %i%%。"	
+S1711	"
+     Your %s (%c) will not affect %s."	src/brogue/Monsters.c:4414	message	game message	yes	1	"
+     你的%s（%c）对%s无效。"	
+S1712	"
+     Your %s (%c) will poison %s for %i%% of $HISHER current health."	src/brogue/Monsters.c:4419	message	game message	yes	1	"
+     你的%s（%c）可使%s中毒，毒伤为其当前血量的 %i%%。"	
+S1713	he	src/brogue/Monsters.c:442	message	game message	yes	1	他	
+S1714	she	src/brogue/Monsters.c:442	message	game message	yes	1	她	
+S1715	$HIMHER	src/brogue/Monsters.c:443	message	game message	yes	1		不译：代词替换表的查找键，必须保留英文原样；替换为空串会破坏 resolvePronounEscapes（查不到 $ 标记）。
+S1716	him	src/brogue/Monsters.c:443	message	game message	yes	1	他	
+S1717	her	src/brogue/Monsters.c:443, src/brogue/Monsters.c:444	message	game message	yes	2	她	兼作宾格与所有格，中文均作“她”
+S1718	$HISHER	src/brogue/Monsters.c:444	message	game message	yes	1		不译：代词替换表的查找键，必须保留英文原样；替换为空串会破坏 resolvePronounEscapes（查不到 $ 标记）。
+S1719	his	src/brogue/Monsters.c:444	message	game message	yes	1	他的	
+S1720	its	src/brogue/Monsters.c:444	message	game message	yes	1	它的	
+S1721	$HIMSELFHERSELF	src/brogue/Monsters.c:445	message	game message	yes	1		不译：代词替换表的查找键，必须保留英文原样；替换为空串会破坏 resolvePronounEscapes（查不到 $ 标记）。
+S1722	herself	src/brogue/Monsters.c:445	message	game message	yes	1	她自己	
+S1723	himself	src/brogue/Monsters.c:445	message	game message	yes	1	他自己	
+S1724	itself	src/brogue/Monsters.c:445	message	game message	yes	1	它自己	
+S1725	yourself	src/brogue/Monsters.c:445	message	game message	yes	1	你自己	
+S1726	"%s is trapped %s %s.
+     "	src/brogue/Monsters.c:4523	message	game message	yes	1	"%s被困%s%s。
+     "	
+S1727	in	src/brogue/Monsters.c:4525, src/brogue/Movement.c:364, src/brogue/Movement.c:384, src/brogue/Movement.c:423	message	game message	yes	4	在	
+S1728	"%s is your ally.
+     "	src/brogue/Monsters.c:4536	message	game message	yes	1	"%s是你的盟友。
+     "	
+S1729	"$HESHE seems ready to learn something new.
+     "	src/brogue/Monsters.c:4543	message	game message	yes	1	"似乎准备好学新本领了。
+     "	
+S1730	"$HESHE seems ready to learn %i new talents.
+     "	src/brogue/Monsters.c:4545	message	game message	yes	1	"似乎准备好学 %i 项新本领了。
+     "	
+S1731	"     %s writhes helplessly on dry land.
+     "	src/brogue/Monsters.c:4565	message	game message	yes	1	"     %s在陆地上无助地扭动。
+     "	
+S1732	"Your %s renders you immune to %s.
+     "	src/brogue/Monsters.c:4573	message	game message	yes	1	"你的%s使你免疫%s。
+     "	
+S1733	"%s deals no direct damage.
+     "	src/brogue/Monsters.c:4575	message	game message	yes	1	"%s不造成直接伤害。
+     "	
+S1734	"%s has a %i%% chance to poison you and typically poisons for %i turns.
+     "	src/brogue/Monsters.c:4586	message	game message	yes	1	"%s有 %i%% 的几率使你中毒，通常持续 %i 回合。
+     "	
+S1735	"%s has a %i%% chance to poison you, typically poisons for %i turns, and at worst, could fatally poison you in %i hit%s.
+     "	src/brogue/Monsters.c:4591	message	game message	yes	1	"%s有 %i%% 的几率使你中毒，通常持续 %i 回合，最糟可在 %i 击%s内毒死你。
+     "	末尾 %s 为复数 s（skip，未译）；若 s 译空则为“%i 击内”
+S1736	"%s has a %i%% chance to hit you, typically hits for %i%% of your current health, and at worst, could defeat you in %i hit%s.
+     "	src/brogue/Monsters.c:4604	message	game message	yes	1	"%s有 %i%% 的几率击中你，通常造成你当前血量 %i%% 的伤害，最糟可在 %i 击%s内击败你。
+     "	末尾 %s 为复数 s（skip，未译）；若 s 译空则为“%i 击内”
+S1737	You deal no direct damage.	src/brogue/Monsters.c:4632	message	game message	yes	1	你不造成直接伤害。	
+S1738	Your %s will slay %s in one stroke.	src/brogue/Monsters.c:4642	message	game message	yes	1	你的%s一击就能斩杀%s。	
+S1739	%s is immune to your attacks.	src/brogue/Monsters.c:4646	message	game message	yes	1	%s免疫你的攻击。	
+S1740	%s is being held captive.	src/brogue/Monsters.c:4651	message	game message	yes	1	%s被关押着。	
+S1741	You have a %i%% chance to hit %s, typically hit for %i%% of $HISHER current health, and at best, could defeat $HIMHER in %i hit%s.	src/brogue/Monsters.c:4668	message	game message	yes	1	你有 %i%% 的几率击中%s，通常造成其当前血量 %i%% 的伤害，最快可在 %i 击%s内击败它。	末尾 %s 为复数 s（skip，未译）；若 s 译空则为“%i 击内”
+S1742	negation charm	src/brogue/Monsters.c:4684	message	game message	yes	1	否定护符	
+S1743	&scroll of negation	src/brogue/Monsters.c:4687	message	game message	yes	1	&否定卷轴	
+S1744	&wand of negation	src/brogue/Monsters.c:4690	message	game message	yes	1	&否定魔杖	
+S1745	"
+     Your %s will %s %s."	src/brogue/Monsters.c:4705	message	game message	yes	1	"
+     你的%s会%s%s。"	
+S1746	shattering charm	src/brogue/Monsters.c:4716	message	game message	yes	1	粉碎护符	
+S1747	&scroll of shattering	src/brogue/Monsters.c:4719	message	game message	yes	1	&粉碎卷轴	
+S1748	&staff of tunneling	src/brogue/Monsters.c:4722	message	game message	yes	1	&挖掘法杖	
+S1749	"
+     Your %s will destroy %s."	src/brogue/Monsters.c:4728	message	game message	yes	1	"
+     你的%s会摧毁%s。"	
+S1750	"
+     Bolts from your %s%s%s%s%s that hit %s will be reflected directly back at you."	src/brogue/Monsters.c:4736	message	game message	yes	1	"
+     你的%s%s%s%s%s发出的法术若击中%s，会直接反射回来打中你。"	其中两个 %s 为复数 s（skip，未译）；若 s 译空则通顺
+S1751	%s has %s.	src/brogue/Monsters.c:4774	message	game message	yes	1	%s有%s。	
+S1752	%s is stripped of $HISHER special traits.	src/brogue/Monsters.c:4784	message	game message	yes	1	%s的特殊能力被剥夺了。	
+S1753	"
+     %s %s."	src/brogue/Monsters.c:4799, src/brogue/Monsters.c:4807	message	game message	yes	2	"
+     %s%s."	纯格式模板：中文词间不用空格，译文去掉 %s 间的空格（格式符数量不变）；句末句点保留。
+S1754	"
+     %s%s has special traits that can be removed by a "	src/brogue/Monsters.c:4814	message	game message	yes	1	"
+     %s%s有特殊能力，可用"	
+S1755	 also	src/brogue/Monsters.c:4814	message	game message	yes	1	也	
+S1756	: it 	src/brogue/Monsters.c:4818	message	game message	yes	1	：	
+S1757	%s looks stronger	src/brogue/Monsters.c:551	message	game message	yes	1	%s看起来更强了	
+S1758	another %s appears!	src/brogue/Monsters.c:606	message	game message	yes	1	又出现了一个%s！	
+S1759	clone	src/brogue/Monsters.c:617	message	game message	yes	1	复制体	新定术语：复制体（clone）
+S1760	you struggle but %s is holding your legs!	src/brogue/Movement.c:1032	message	game message	yes	1	你奋力挣扎，但%s抓着你的腿不放！	
+S1761	you cannot move; %s is holding your legs!	src/brogue/Movement.c:1038	message	game message	yes	1	你动弹不得，%s抓着你的腿！	
+S1762	Dive into the depths?	src/brogue/Movement.c:1066	message	game message	yes	1	要潜入深水吗？	
+S1763	Venture into flame?	src/brogue/Movement.c:1078	message	game message	yes	1	要踏入火焰吗？	
+S1764	Venture into dangerous gas?	src/brogue/Movement.c:1089	message	game message	yes	1	要踏入危险气体吗？	
+S1765	Step onto the pressure plate?	src/brogue/Movement.c:1105	message	game message	yes	1	要踩上压力板吗？	
+S1766	you struggle but cannot free yourself.	src/brogue/Movement.c:1148	message	game message	yes	1	你奋力挣扎，却挣脱不开。	
+S1767	you are hovering above %s.	src/brogue/Movement.c:163	message	game message	yes	1	你悬停在%s上方。	
+S1768	You have not explored that location.	src/brogue/Movement.c:1679	message	game message	yes	1	你还没探索过那个位置。	
+S1769	Travel this route? (y/n)	src/brogue/Movement.c:1699	message	game message	yes	1	走这条路线吗？（y/n）	
+S1770	No path is available.	src/brogue/Movement.c:1728	message	game message	yes	1	没有可走的路。	
+S1771	Not while you're confused.	src/brogue/Movement.c:1951	message	game message	yes	1	混乱状态下不行。	
+S1772	Not while you're trapped.	src/brogue/Movement.c:1955	message	game message	yes	1	被困住时不行。	
+S1773	Exploring... press any key to stop.	src/brogue/Movement.c:1977, src/brogue/Movement.c:1982	message	game message	yes	2	探索中……按任意键停止。	
+S1774	Exploring... touch anywhere to stop.	src/brogue/Movement.c:1977, src/brogue/Movement.c:1982	message	game message	yes	2	探索中……触摸任意处停止。	
+S1775	benevolent magic	src/brogue/Movement.c:198	message	game message	yes	1	善意魔法	新定术语：善意魔法（benevolent magic）
+S1776	the Amulet of Yendor	src/brogue/Movement.c:198	message	game message	yes	1	耶诺德护符	
+S1777	malevolent magic	src/brogue/Movement.c:201	message	game message	yes	1	恶意魔法	新定术语：恶意魔法（malevolent magic）
+S1778	mysterious magic	src/brogue/Movement.c:204	message	game message	yes	1	神秘魔法	新定术语：神秘魔法（mysterious magic）
+S1779	Playing... press any key to stop.	src/brogue/Movement.c:2047	message	game message	yes	1	播放中……按任意键停止。	
+S1780	Playing... touch anywhere to stop.	src/brogue/Movement.c:2047	message	game message	yes	1	播放中……触摸任意处停止。	
+S1781	you can detect the aura of %s here.	src/brogue/Movement.c:207	message	game message	yes	1	你能在此察觉到%s的气息。	
+S1782	you are already there.	src/brogue/Movement.c:2167	message	game message	yes	1	你已经在那儿了。	
+S1783	You descend.	src/brogue/Movement.c:2188	message	game message	yes	1	你走下楼梯。	
+S1784	large	src/brogue/Movement.c:219	message	game message	yes	1	大的	指怪物体型大，非波动强度
+S1785	small	src/brogue/Movement.c:219	message	game message	yes	1	小的	指怪物体型小，非波动强度
+S1786	the crystal archway repels you with a mysterious force!	src/brogue/Movement.c:2199	message	game message	yes	1	水晶拱门以一股神秘力量将你弹开！	
+S1787	(Only the bearer of the Amulet of Yendor may pass.)	src/brogue/Movement.c:2200, src/brogue/Movement.c:2218	message	game message	yes	2	（只有耶诺德护符的持有者才能通过。）	
+S1788	You ascend.	src/brogue/Movement.c:2210	message	game message	yes	1	你走上楼梯。	
+S1789	The dungeon exit is magically sealed!	src/brogue/Movement.c:2217	message	game message	yes	1	地牢出口被魔法封住了！	
+S1790	under 	src/brogue/Movement.c:223	message	game message	yes	1	来自下方	
+S1791	coming from within 	src/brogue/Movement.c:225	message	game message	yes	1	来自	
+S1792	you see %s.	src/brogue/Movement.c:2260, src/brogue/Movement.c:2268	message	game message	yes	2	你看到%s。	
+S1793	in 	src/brogue/Movement.c:227	message	game message	yes	1	来自	
+S1794	over 	src/brogue/Movement.c:229	message	game message	yes	1	来自	
+S1795	here	src/brogue/Movement.c:232	message	game message	yes	1	就在这儿	
+S1796	you can sense a %s psychic emanation %s%s.	src/brogue/Movement.c:236	message	game message	yes	1	你能感觉到一股%s心灵波动%s%s。	新定术语：心灵波动（psychic emanation）
+S1797	you remember seeing %s here.	src/brogue/Movement.c:258	message	game message	yes	1	你记得在这里见过%s。	
+S1798	you expect %s to be here.	src/brogue/Movement.c:262	message	game message	yes	1	你料想%s会在这里。	
+S1799	you can perceive the faint outline of %s in %s.	src/brogue/Movement.c:277	message	game message	yes	1	你能隐约看到%s在%s中的轮廓。	
+S1800	 embedded	src/brogue/Movement.c:288	message	game message	yes	1	嵌	
+S1801	 trapped	src/brogue/Movement.c:290	message	game message	yes	1	困	
+S1802	 shackled in place	src/brogue/Movement.c:293	message	game message	yes	1	被铐住	
+S1803	 frozen in place	src/brogue/Movement.c:296	message	game message	yes	1	被冻住	
+S1804	 entangled	src/brogue/Movement.c:299	message	game message	yes	1	被缠住	
+S1805	 flying	src/brogue/Movement.c:302	message	game message	yes	1	飞	
+S1806	 hovering	src/brogue/Movement.c:302	message	game message	yes	1	悬停	
+S1807	over	src/brogue/Movement.c:303, src/brogue/Movement.c:311, src/brogue/Movement.c:353	message	game message	yes	3	越	与“飞/悬停”等动词搭配，固定模板语序所限，个别组合略生硬
+S1808	 gliding	src/brogue/Movement.c:306	message	game message	yes	1	滑行	
+S1809	 drifting	src/brogue/Movement.c:306, src/brogue/Movement.c:382	message	game message	yes	2	漂流	
+S1810	 struggling	src/brogue/Movement.c:308	message	game message	yes	1	挣扎	
+S1811	 swimming	src/brogue/Movement.c:308	message	game message	yes	1	游	
+S1812	 suspended in mid-air	src/brogue/Movement.c:310	message	game message	yes	1	悬在半空	
+S1813	 staggering	src/brogue/Movement.c:315	message	game message	yes	1	蹒跚	
+S1814	 lying	src/brogue/Movement.c:318, src/brogue/Movement.c:382	message	game message	yes	2	躺	
+S1815	 resting	src/brogue/Movement.c:321	message	game message	yes	1	歇	
+S1816	 sleeping	src/brogue/Movement.c:325	message	game message	yes	1	睡	
+S1817	 wandering	src/brogue/Movement.c:329	message	game message	yes	1	游荡	
+S1818	 standing	src/brogue/Movement.c:329, src/brogue/Movement.c:332, src/brogue/Movement.c:335, src/brogue/Movement.c:338, src/brogue/Movement.c:341	message	game message	yes	5	站	
+S1819	 fleeing	src/brogue/Movement.c:332	message	game message	yes	1	逃	
+S1820	 charging	src/brogue/Movement.c:335	message	game message	yes	1	冲	
+S1821	 following you	src/brogue/Movement.c:338	message	game message	yes	1	跟随你	
+S1822	, burning,	src/brogue/Movement.c:346	message	game message	yes	1	，着火，	
+S1823	 in 	src/brogue/Movement.c:355	message	game message	yes	1	在	前置介词，里/上无法区分，统一作“在”
+S1824	 on 	src/brogue/Movement.c:355	message	game message	yes	1	在	前置介词，里/上无法区分，统一作“在”
+S1825	%s %s %s %s%s.	src/brogue/Movement.c:358, src/brogue/Movement.c:387, src/brogue/Movement.c:397	message	game message	yes	3	%s%s%s%s%s.	纯格式模板：中文词间不用空格，译文去掉 %s 间的空格（格式符数量不变）；句末句点保留。
+S1826	through	src/brogue/Movement.c:363, src/brogue/Movement.c:384	message	game message	yes	2	穿过	
+S1827	across	src/brogue/Movement.c:363, src/brogue/Movement.c:385	message	game message	yes	2	越过	
+S1828	 enclosed	src/brogue/Movement.c:380	message	game message	yes	1	被围住	
+S1829	you %s %s.	src/brogue/Movement.c:391	message	game message	yes	1	你%s%s。	
+S1830	see	src/brogue/Movement.c:391, src/brogue/Time.c:2493	message	game message	yes	2	看到	
+S1831	sense	src/brogue/Movement.c:391, src/brogue/Time.c:2493	message	game message	yes	2	察觉到	
+S1832	unknown terrain	src/brogue/Movement.c:413	message	game message	yes	1	未知地形	
+S1833	the %s	src/brogue/Movement.c:418	message	game message	yes	1	%s	英文定冠词不译，只留地形名
+S1834	you use your %s %s %s.	src/brogue/Movement.c:443	message	game message	yes	1	你用%s%s%s。	
+S1835	%s vomit%s profusely	src/brogue/Movement.c:493	message	game message	yes	1	%s%s大口呕吐	第二个 %s 为复数 s（skip，未译）；若 s 译空则通顺
+S1836	you free the grateful %s and gain a faithful ally.	src/brogue/Movement.c:535	message	game message	yes	1	你放走了感激的%s，得到一位忠实的盟友。	
+S1837	Degrade your %s by attacking %s?	src/brogue/Movement.c:576	message	game message	yes	1	攻击%s会损坏你的%s？	
+S1838	Are you sure you want to attack %s?	src/brogue/Movement.c:601	message	game message	yes	1	确定要攻击%s吗？	
+S1839	||~~\//\	src/brogue/Movement.c:643	message	game message	yes	1		ASCII 图形，不译
+S1840	||--\//\	src/brogue/Movement.c:701	message	game message	yes	1		ASCII 图形，不译
+S1841	Risk stumbling into lava?	src/brogue/Movement.c:884	message	game message	yes	1	要冒险踏入岩浆吗？	
+S1842	Free the captive %s?	src/brogue/Movement.c:957	message	game message	yes	1	要释放被囚的%s吗？	
+S1843	none	src/brogue/Recordings.c:1001, src/brogue/RogueMain.c:1207, src/brogue/RogueMain.c:1373	message	game message	yes	3	无	
+S1844	recording ended	src/brogue/Recordings.c:1001, src/brogue/RogueMain.c:1207, src/brogue/RogueMain.c:1373	message	game message	yes	3	录像已结束	
+S1845	%s (%i)	src/brogue/Recordings.c:1112	message	game message	yes	1	%s (%i)	文件名格式，保持原样
+S1846	...%05lu	src/brogue/Recordings.c:1132	message	game message	yes	1	...%05lu	种子号缩写格式，不译
+S1847	#%s	src/brogue/Recordings.c:1138	message	game message	yes	1	#%s	文件名格式，保持原样
+S1848	Saved %s #%s at depth %d	src/brogue/Recordings.c:1143	message	game message	yes	1	%s #%s 第%d层存档	
+S1849	%s #%s Quit at depth %d	src/brogue/Recordings.c:1145	message	game message	yes	1	%s #%s 第%d层退出	
+S1850	%s #%s Died at depth %d	src/brogue/Recordings.c:1147	message	game message	yes	1	%s #%s 死于第%d层	
+S1851	%s #%s Mastered the dungeons	src/brogue/Recordings.c:1149	message	game message	yes	1	%s #%s 通关地牢	
+S1852	%s #%s Escaped the dungeons	src/brogue/Recordings.c:1151	message	game message	yes	1	%s #%s 逃出地牢	
+S1853	 (wizard)	src/brogue/Recordings.c:1154	message	game message	yes	1	（巫师模式）	
+S1854	 (easy)	src/brogue/Recordings.c:1156	message	game message	yes	1	（简单模式）	
+S1855	Save game as (<esc> to cancel): 	src/brogue/Recordings.c:1191	message	game message	yes	1	存档另存为（按 <esc> 取消）：	
+S1856	File of that name already exists. Overwrite?	src/brogue/Recordings.c:1194, src/brogue/Recordings.c:1241	message	game message	yes	2	同名文件已存在，覆盖吗？	
+S1857	Saved.	src/brogue/Recordings.c:1200	message	game message	yes	1	已保存。	
+S1858	Save recording as (<esc> to cancel): 	src/brogue/Recordings.c:1237	message	game message	yes	1	录像另存为（按 <esc> 取消）：	
+S1859	down	src/brogue/Recordings.c:1382	message	game message	yes	1	下	
+S1860	left	src/brogue/Recordings.c:1382	message	game message	yes	1	左	
+S1861	left arrow	src/brogue/Recordings.c:1382	message	game message	yes	1	左方向键	
+S1862	right	src/brogue/Recordings.c:1382	message	game message	yes	1	右	
+S1863	up arrow	src/brogue/Recordings.c:1382	message	game message	yes	1	上方向键	
+S1864	down arrow	src/brogue/Recordings.c:1383	message	game message	yes	1	下方向键	
+S1865	downleft	src/brogue/Recordings.c:1383	message	game message	yes	1	左下	
+S1866	downright	src/brogue/Recordings.c:1383	message	game message	yes	1	右下	
+S1867	right arrow	src/brogue/Recordings.c:1383	message	game message	yes	1	右方向键	
+S1868	upleft	src/brogue/Recordings.c:1383	message	game message	yes	1	左上	
+S1869	upright	src/brogue/Recordings.c:1383	message	game message	yes	1	右上	
+S1870	acknowledge	src/brogue/Recordings.c:1384	message	game message	yes	1	确认	
+S1871	ascend	src/brogue/Recordings.c:1384	message	game message	yes	1	上楼	
+S1872	auto rest	src/brogue/Recordings.c:1384	message	game message	yes	1	自动休息	
+S1873	descend	src/brogue/Recordings.c:1384	message	game message	yes	1	下楼	
+S1874	inventory	src/brogue/Recordings.c:1384	message	game message	yes	1	物品栏	
+S1875	rest	src/brogue/Recordings.c:1384	message	game message	yes	1	休息	
+S1876	search	src/brogue/Recordings.c:1384	message	game message	yes	1	搜索	
+S1877	apply	src/brogue/Recordings.c:1385	message	game message	yes	1	使用	
+S1878	call	src/brogue/Recordings.c:1385	message	game message	yes	1	命名	
+S1879	drop	src/brogue/Recordings.c:1385	message	game message	yes	1	丢弃	
+S1880	equip	src/brogue/Recordings.c:1385	message	game message	yes	1	装备	
+S1881	relabel	src/brogue/Recordings.c:1385	message	game message	yes	1	改名	
+S1882	throw	src/brogue/Recordings.c:1385	message	game message	yes	1	投掷	
+S1883	unequip	src/brogue/Recordings.c:1385	message	game message	yes	1	卸下	
+S1884	autoplay	src/brogue/Recordings.c:1387	message	game message	yes	1	自动播放	
+S1885	discoveries	src/brogue/Recordings.c:1387	message	game message	yes	1	已发现物品	
+S1886	explore	src/brogue/Recordings.c:1387	message	game message	yes	1	探索	
+S1887	help	src/brogue/Recordings.c:1387	message	game message	yes	1	帮助	
+S1888	repeat travel	src/brogue/Recordings.c:1387	message	game message	yes	1	重复行走	
+S1889	seed	src/brogue/Recordings.c:1387	message	game message	yes	1	种子	
+S1890	delete	src/brogue/Recordings.c:1388	message	game message	yes	1	删除	
+S1891	easy mode	src/brogue/Recordings.c:1388	message	game message	yes	1	简单模式	新定术语：Easy Mode 简单模式
+S1892	escape	src/brogue/Recordings.c:1388	message	game message	yes	1	退出	
+S1893	open file	src/brogue/Recordings.c:1388	message	game message	yes	1	打开文件	
+S1894	period	src/brogue/Recordings.c:1388	message	game message	yes	1	句点键	即 . 键
+S1895	return	src/brogue/Recordings.c:1388	message	game message	yes	1	回车键	
+S1896	tab	src/brogue/Recordings.c:1388	message	game message	yes	1	Tab 键	
+S1897	numpad 0	src/brogue/Recordings.c:1389	message	game message	yes	1	小键盘 0	新定术语：numpad 小键盘
+S1898	numpad 1	src/brogue/Recordings.c:1389	message	game message	yes	1	小键盘 1	
+S1899	numpad 2	src/brogue/Recordings.c:1389	message	game message	yes	1	小键盘 2	
+S1900	numpad 3	src/brogue/Recordings.c:1389	message	game message	yes	1	小键盘 3	
+S1901	numpad 4	src/brogue/Recordings.c:1389	message	game message	yes	1	小键盘 4	
+S1902	numpad 5	src/brogue/Recordings.c:1389	message	game message	yes	1	小键盘 5	
+S1903	numpad 6	src/brogue/Recordings.c:1389	message	game message	yes	1	小键盘 6	
+S1904	numpad 7	src/brogue/Recordings.c:1390	message	game message	yes	1	小键盘 7	
+S1905	numpad 8	src/brogue/Recordings.c:1390	message	game message	yes	1	小键盘 8	
+S1906	numpad 9	src/brogue/Recordings.c:1390	message	game message	yes	1	小键盘 9	
+S1907	"Key: %c	(%s)"	src/brogue/Recordings.c:1395	message	game message	yes	1	"按键：%c	（%s）"	
+S1908	"Key: %i	(%s)"	src/brogue/Recordings.c:1397	message	game message	yes	1	"按键：%i	（%s）"	
+S1909	 + CRTL	src/brogue/Recordings.c:1405	message	game message	yes	1	 + CTRL	原文 CRTL 疑似 CTRL 笔误，译文已更正
+S1910	 + SHIFT	src/brogue/Recordings.c:1408	message	game message	yes	1	 + SHIFT	
+S1911	Parse recording: 	src/brogue/Recordings.c:1439	message	game message	yes	1	解析录像：	新定术语：recording 录像；playback 回放
+S1912	Recording.broguerec	src/brogue/Recordings.c:1439	message	game message	yes	1		默认录像文件名，不译
+S1913	Recording Description.txt	src/brogue/Recordings.c:1452	message	game message	yes	1		默认描述文件名，不译
+S1914	"Parsed file ""%s"":
+	Version: %s
+	Seed: %lld
+	Number of turns: %lu
+	Number of depth changes: %lu
+	File length: %lu
+"	src/brogue/Recordings.c:1463	message	game message	yes	1	"已解析文件“%s”：
+	版本：%s
+	种子：%lld
+	回合数：%lu
+	层数变化：%lu
+	文件长度：%lu
+"	新定术语：turn 回合
+S1915	Mouse click: (%i, %i)	src/brogue/Recordings.c:1483	message	game message	yes	1	鼠标点击：(%i, %i)	
+S1916	"	RNG check: %i"	src/brogue/Recordings.c:1487	message	game message	yes	1	"	随机数校验：%i"	
+S1917	Saved game loaded	src/brogue/Recordings.c:1490	message	game message	yes	1	存档已载入	
+S1918	UNKNOWN EVENT TYPE: %i	src/brogue/Recordings.c:1493	message	game message	yes	1	未知事件类型：%i	
+S1919	"
+Event %li, loc %li, length %li:%s	%s"	src/brogue/Recordings.c:1496	message	game message	yes	1	"
+事件 %li，位置 %li，长度 %li：%s	%s"	
+S1920	File parsed.	src/brogue/Recordings.c:1505	message	game message	yes	1	文件已解析。	
+S1921	wb	src/brogue/Recordings.c:203, src/brogue/Recordings.c:545, src/brogue/Recordings.c:1267, src/platform/tiles.c:480	message	game message	yes	4		fopen 文件打开模式串，不译
+S1922	r+b	src/brogue/Recordings.c:209	message	game message	yes	1		fopen 文件打开模式串，不译
+S1923	ab	src/brogue/Recordings.c:237	message	game message	yes	1		fopen 文件打开模式串，不译
+S1924	rb	src/brogue/Recordings.c:255, src/brogue/Recordings.c:1266, src/brogue/RogueMain.c:57, src/platform/tiles.c:473	message	game message	yes	4		fopen 文件打开模式串，不译
+S1925	"Playback of the recording has diverged from the originally recorded game.
+
+\
+This could be caused by recording or playing the file on a modified version of Brogue, or it could \
+simply be the result of a bug.
+
+\
+If this is a different computer from the one on which the recording was saved, the recording \
+might succeed on the original computer."	src/brogue/Recordings.c:299	message	game message	yes	1	"录像回放已偏离原先录制的游戏。
+
+可能是在修改过的 Brogue 版本上录制或播放此文件所致，也可能只是个 bug。
+
+如果这台电脑与保存录像的电脑不同，或许在原电脑上可以成功播放。"	原文中的反斜杠为 C 源码续行符（运行时不存在），译文不保留
+S1926	Playback is out of sync.	src/brogue/Recordings.c:313	message	game message	yes	1	回放不同步。	
+S1927	"Playback panic at location %li! Turn number %li.
+"	src/brogue/Recordings.c:329	message	game message	yes	1	"回放异常，位置 %li！回合 %li。
+"	
+S1928	 Saved game loaded 	src/brogue/Recordings.c:353	message	game message	yes	1	 存档已载入 	
+S1929	Unrecognized event type in playback.	src/brogue/Recordings.c:367	message	game message	yes	1	回放中出现无法识别的事件类型。	
+S1930	Unrecognized event type in playback: event ID %i	src/brogue/Recordings.c:368	message	game message	yes	1	回放中出现无法识别的事件类型：事件 ID %i	
+S1931	"%lu	"	src/brogue/Recordings.c:396	message	game message	yes	1		纯格式串不译
+S1932	"Recording buffer length exceeded at location %li! Turn number %li.
+"	src/brogue/Recordings.c:48	message	game message	yes	1	"录像缓冲区溢出，位置 %li！回合 %li。
+"	
+S1933	This file is from version %s and cannot be opened in version %s.	src/brogue/Recordings.c:512, src/brogue/Recordings.c:515	message	game message	yes	2	此文件来自版本 %s，无法在版本 %s 中打开。	
+S1934	"Event type mismatch in RNG check.
+"	src/brogue/Recordings.c:563	message	game message	yes	1	"随机数校验中事件类型不符。
+"	
+S1935	"Expected RNG output of %li; got %i.
+"	src/brogue/Recordings.c:566	message	game message	yes	1	"随机数应为 %li，实际为 %i。
+"	
+S1936	 Out of sync 	src/brogue/Recordings.c:597, src/brogue/Recordings.c:797, src/brogue/Recordings.c:868	message	game message	yes	3	 不同步 	
+S1937	Commands:	src/brogue/Recordings.c:611	message	game message	yes	1	命令：	
+S1938	         <space>: ****pause or unpause playback	src/brogue/Recordings.c:613	message	game message	yes	1	         <空格>：****暂停或继续回放	
+S1939	   k or up arrow: ****play back faster	src/brogue/Recordings.c:614	message	game message	yes	1	   k 或上方向键：****加快回放	
+S1940	 j or down arrow: ****play back slower	src/brogue/Recordings.c:615	message	game message	yes	1	 j 或下方向键：****减慢回放	
+S1941	               <: ****go to previous level	src/brogue/Recordings.c:616	message	game message	yes	1	               <：****回到上一层	
+S1942	               >: ****go to next level	src/brogue/Recordings.c:617	message	game message	yes	1	               >：****前往下一层	
+S1943	             0-9: ****skip to specified turn number	src/brogue/Recordings.c:618	message	game message	yes	1	             0-9：****跳到指定回合	
+S1944	l or right arrow: ****advance one turn (shift for 5 turns; control for 20)	src/brogue/Recordings.c:619	message	game message	yes	1	l 或右方向键：****前进一回合（按 shift 前进 5 回合，按 control 前进 20 回合）	
+S1945	           <tab>: ****enable or disable omniscience	src/brogue/Recordings.c:621	message	game message	yes	1	           <Tab>：****开启或关闭全知	新定术语：omniscience 全知
+S1946	          return: ****examine surroundings	src/brogue/Recordings.c:622	message	game message	yes	1	          回车：****查看周围环境	
+S1947	               i: ****display inventory	src/brogue/Recordings.c:623	message	game message	yes	1	               i：****显示物品栏	
+S1948	               D: ****display discovered items	src/brogue/Recordings.c:624	message	game message	yes	1	               D：****显示已发现物品	
+S1949	               V: ****view saved recording	src/brogue/Recordings.c:625	message	game message	yes	1	               V：****查看已存录像	
+S1950	               O: ****open and resume saved game	src/brogue/Recordings.c:626	message	game message	yes	1	               O：****打开并继续存档	
+S1951	               N: ****begin a new game	src/brogue/Recordings.c:627	message	game message	yes	1	               N：****开始新游戏	
+S1952	               Q: ****quit to title screen	src/brogue/Recordings.c:628	message	game message	yes	1	               Q：****退出到标题画面	
+S1953	        -- press any key to continue --	src/brogue/Recordings.c:630	message	game message	yes	1	        -- 按任意键继续 --	
+S1954	[     Loading...   ]	src/brogue/Recordings.c:745, src/brogue/Recordings.c:1346	message	game message	yes	2	[     载入中...   ]	
+S1955	Go to turn number: 	src/brogue/Recordings.c:789	message	game message	yes	1	跳到回合：	
+S1956	%lu	src/brogue/Recordings.c:794	message	game message	yes	1		纯格式串不译
+S1957	 Already at turn %li 	src/brogue/Recordings.c:799	message	game message	yes	1	 已在回合 %li 	
+S1958	recording paused.	src/brogue/Recordings.c:813	message	game message	yes	1	录像已暂停。	
+S1959	recording paused. Press space to play.	src/brogue/Recordings.c:813	message	game message	yes	1	录像已暂停。按空格播放。	
+S1960	recording unpaused.	src/brogue/Recordings.c:820	message	game message	yes	1	录像继续播放。	
+S1961	 Faster 	src/brogue/Recordings.c:852	message	game message	yes	1	 更快 	
+S1962	 Slower 	src/brogue/Recordings.c:861	message	game message	yes	1	 更慢 	
+S1963	Omniscience enabled.	src/brogue/Recordings.c:878	message	game message	yes	1	全知已开启。	
+S1964	Omniscience disabled.	src/brogue/Recordings.c:880	message	game message	yes	1	全知已关闭。	
+S1965	 Already reached deepest depth explored 	src/brogue/Recordings.c:888	message	game message	yes	1	 已到达探索过的最深层 	
+S1966	 Already at end of recording 	src/brogue/Recordings.c:925	message	game message	yes	1	 已到录像末尾 	
+S1967	Rewind?	src/brogue/Recordings.c:928	message	game message	yes	1	倒带？	
+S1968	View recording: 	src/brogue/Recordings.c:959	message	game message	yes	1	查看录像：	
+S1969	File not found.	src/brogue/Recordings.c:967, src/brogue/Recordings.c:982, src/brogue/Recordings.c:1424	message	game message	yes	3	文件未找到。	
+S1970	Open saved game: 	src/brogue/Recordings.c:975	message	game message	yes	1	打开存档：	
+S1971	Close recording and begin a new game?	src/brogue/Recordings.c:989	message	game message	yes	1	关闭录像并开始新游戏？	
+S1972	(The player quit at this point.)	src/brogue/RogueMain.c:1073	message	game message	yes	1	（玩家在此退出了。）	
+S1973	You die...	src/brogue/RogueMain.c:1081	message	game message	yes	1	你死了…	
+S1974	 (press 'i' to view your inventory)	src/brogue/RogueMain.c:1084	message	game message	yes	1	（按 'i' 查看物品栏）	
+S1975	 -- Press space or click to continue, or press 'i' to view inventory -- 	src/brogue/RogueMain.c:1099	message	game message	yes	1	 -- 按空格或点击继续，或按 'i' 查看物品栏 -- 	
+S1976	...but then you get better.	src/brogue/RogueMain.c:1118	message	game message	yes	1	……不过后来你又好了。	
+S1977	%s on depth %i	src/brogue/RogueMain.c:1141	message	game message	yes	1	%s，第 %i 层	
+S1978	Killed by a%s %s on depth %i	src/brogue/RogueMain.c:1143	message	game message	yes	1	死于%s%s，第 %i 层	第 1 个 %s 为冠词 a/an 的 n（元音开头怪物名时），第 2 个为怪物名；中文无冠词，保留格式符会导致个别怪物名前多出 n，需代码层处理
+S1979	 with %li gold	src/brogue/RogueMain.c:1157	message	game message	yes	1	，带 %li 金币	
+S1980	 with treasure worth %li gold	src/brogue/RogueMain.c:1157	message	game message	yes	1	，带价值 %li 金币的宝物	
+S1981	, amulet in hand	src/brogue/RogueMain.c:1161	message	game message	yes	1	，护符在手	
+S1982	%s: %s	src/brogue/RogueMain.c:1176, src/brogue/RogueMain.c:1321	message	game message	yes	2		纯格式串不译
+S1983	"Recording: %s ended after %li turns (game over).
+"	src/brogue/RogueMain.c:1197	message	game message	yes	1	"录像：%s 在 %li 回合后结束（游戏结束）。
+"	
+S1984	Died	src/brogue/RogueMain.c:1211	message	game message	yes	1	死亡	
+S1985	Light streams through the portal, and you are teleported out of the dungeon.	src/brogue/RogueMain.c:1240	message	game message	yes	1	光芒从传送门涌出，你被传送出了地牢。	
+S1986	Congratulations; you have transcended the Dungeons of Doom!                 	src/brogue/RogueMain.c:1244	message	game message	yes	1	恭喜，你已征服末日地牢！                 	新定术语：Dungeons of Doom 末日地牢；保留原文末尾空格
+S1987	You retire in splendor, forever renowned for your remarkable triumph.     	src/brogue/RogueMain.c:1248	message	game message	yes	1	你光荣退隐，因这非凡的胜利而永载史册。     	保留原文末尾空格
+S1988	You are bathed in sunlight as you throw open the heavy doors.	src/brogue/RogueMain.c:1250	message	game message	yes	1	你推开沉重的大门，沐浴在阳光之中。	
+S1989	Congratulations; you have escaped from the Dungeons of Doom!     	src/brogue/RogueMain.c:1254	message	game message	yes	1	恭喜，你已逃出末日地牢！     	保留原文末尾空格
+S1990	You sell your treasures and live out your days in fame and glory.	src/brogue/RogueMain.c:1257	message	game message	yes	1	你卖掉宝物，在名声与荣耀中度过余生。	
+S1991	Gold	src/brogue/RogueMain.c:1269	message	game message	yes	1	金币	
+S1992	The Birthright of Yendor	src/brogue/RogueMain.c:1280	message	game message	yes	1	耶诺德的传家宝	新定术语：The Birthright of Yendor 耶诺德的传家宝（结算画面护符行）
+S1993	TOTAL:	src/brogue/RogueMain.c:1303	message	game message	yes	1	总计：	
+S1994	Achievements	src/brogue/RogueMain.c:1316	message	game message	yes	1	成就	
+S1995	%s the Dungeons of Doom!	src/brogue/RogueMain.c:1329	message	game message	yes	1	%s末日地牢！	%s 由代码填入英文 Mastered/Escaped，需代码层翻译动词，否则会显示英文
+S1996	"
+
+Benchmark took a total of %lu seconds.
+"	src/brogue/RogueMain.c:133	message	game message	yes	1	"
+
+基准测试总共用时 %lu 秒。
+"	新定术语：benchmark 基准测试
+S1997	%s the Dungeons of Doom with a lumenstone!	src/brogue/RogueMain.c:1331	message	game message	yes	1	%s末日地牢，带一颗光石！	%s 由代码填入英文 Mastered/Escaped，需代码层翻译动词，否则会显示英文
+S1998	%s the Dungeons of Doom with %i lumenstones!	src/brogue/RogueMain.c:1333	message	game message	yes	1	%s末日地牢，带 %i 颗光石！	%s 由代码填入英文 Mastered/Escaped，需代码层翻译动词，否则会显示英文
+S1999	"Recording: %s ended after %li turns (victory).
+"	src/brogue/RogueMain.c:1363	message	game message	yes	1	"录像：%s 在 %li 回合后结束（胜利）。
+"	
+S2000	Alas, all hope of salvation is lost. You shed scalding tears at your plight.	src/brogue/RogueMain.c:1386	message	game message	yes	1	唉，获救的希望尽失。你为自己的处境流下滚烫的泪水。	
+S2001	A dark presence surrounds you, whispering promises of stolen power.	src/brogue/RogueMain.c:1389	message	game message	yes	1	一股黑暗气息笼罩着你，低语着窃取力量的许诺。	
+S2002	Succumb to demonic temptation (i.e. enable Easy Mode)?	src/brogue/RogueMain.c:1390	message	game message	yes	1	屈服于恶魔的诱惑（即开启简单模式）？	
+S2003	An ancient and terrible evil burrows into your willing flesh!	src/brogue/RogueMain.c:1392	message	game message	yes	1	一股古老可怖的邪恶钻入你甘愿的身躯！	
+S2004	Wracked by spasms, your body contorts into an ALL-POWERFUL AMPERSAND!!!	src/brogue/RogueMain.c:1397	message	game message	yes	1	痉挛折磨着你，你的身体扭曲成一个无所不能的“&”！！！	
+S2005	You have a feeling that you will take 20% as much damage from now on.	src/brogue/RogueMain.c:1398	message	game message	yes	1	你感觉从今往后只会受到 20% 的伤害。	原文 20% 为字面百分号（非格式符）；合并校验正则会把“% a”误判为格式符，属误报
+S2006	But great power comes at a great price -- specifically, a 90% income tax rate.	src/brogue/RogueMain.c:1399	message	game message	yes	1	但强大的力量总要付出代价——具体来说，90% 的所得税率。	原文 90% 为字面百分号（非格式符）；合并校验正则会把“% i”误判为格式符，属误报
+S2007	th	src/brogue/RogueMain.c:140, src/brogue/RogueMain.c:153	message	game message	yes	2		中文无序数后缀，译为空串（S2015 的 %s 填此串时输出为空，即“第 26 层”）
+S2008	The evil dissipates, hissing, from the air around you.	src/brogue/RogueMain.c:1401	message	game message	yes	1	邪恶嘶嘶作响，从你周围的空气中消散了。	
+S2009	st	src/brogue/RogueMain.c:147, src/platform/term.c:166	message	game message	yes	2		中文无序数后缀，译为空串（S2015 的 %s 填此串时输出为空）
+S2010	nd	src/brogue/RogueMain.c:149	message	game message	yes	1		中文无序数后缀，译为空串（S2015 的 %s 填此串时输出为空）
+S2011	rd	src/brogue/RogueMain.c:151	message	game message	yes	1		中文无序数后缀，译为空串（S2015 的 %s 填此串时输出为空）
+S2012	Hello and welcome, adventurer, to the Dungeons of Doom!	src/brogue/RogueMain.c:159	message	game message	yes	1	你好，冒险者，欢迎来到末日地牢！	
+S2013	Retrieve the 	src/brogue/RogueMain.c:160	message	game message	yes	1	取回	与 S2014、S2015 拼成一句
+S2014	Amulet of Yendor	src/brogue/RogueMain.c:162	message	game message	yes	1	耶诺德护符	
+S2015	 from the %i%s floor and escape with it!	src/brogue/RogueMain.c:164	message	game message	yes	1	，它在第 %i%s 层，带它逃出去！	第 %i 层后的 %s 为序数后缀（th/st/nd/rd），已译为空串，见 S2007/S2009–S2011
+S2016	Press <?> for help at any time.	src/brogue/RogueMain.c:168	message	game message	yes	1	随时按 <?> 查看帮助。	
+S2017	The doors to the dungeon slam shut behind you.	src/brogue/RogueMain.c:170	message	game message	yes	1	地牢的大门在你身后砰然关闭。	
+S2018	"Brogue version: %s
+"	src/brogue/RogueMain.c:40	message	game message	yes	1	"Brogue 版本：%s
+"	
+S2019	"Supports variant (rapid_brogue): %s
+"	src/brogue/RogueMain.c:41	message	game message	yes	1	"支持变体（rapid_brogue）：%s
+"	变体标识 rapid_brogue 保留英文
+S2020	"Supports variant (bullet_brogue): %s
+"	src/brogue/RogueMain.c:42	message	game message	yes	1	"支持变体（bullet_brogue）：%s
+"	变体标识 bullet_brogue 保留英文
+S2021	"
+Failed to place stairs for level %d! Please report this error
+"	src/brogue/RogueMain.c:703	message	game message	yes	1	"
+第 %d 层楼梯放置失败！请报告此错误
+"	
+S2022	Below you lies %s.	src/brogue/RogueMain.c:873	message	game message	yes	1	你脚下是%s。	
+S2023	"        %s (%s)%s%s
+"	src/brogue/SeedCatalog.c:108	message	game message	yes	1		纯格式串不译
+S2024	ally	src/brogue/SeedCatalog.c:121, src/brogue/SeedCatalog.c:128	message	game message	yes	2	盟友	种子目录 CSV 中的类别值
+S2025	A caged 	src/brogue/SeedCatalog.c:123	message	game message	yes	1	笼中的	新定术语：caged 笼中的；接怪物名，如“笼中的哥布林”
+S2026	caged	src/brogue/SeedCatalog.c:123	message	game message	yes	1	笼中	种子目录 CSV 中的状态值
+S2027	A shackled 	src/brogue/SeedCatalog.c:125	message	game message	yes	1	戴镣铐的	新定术语：shackled 戴镣铐的
+S2028	shackled	src/brogue/SeedCatalog.c:125	message	game message	yes	1	戴镣铐	种子目录 CSV 中的状态值
+S2029	An allied 	src/brogue/SeedCatalog.c:129	message	game message	yes	1	盟友	接怪物名，如“盟友食人魔”
+S2030	allied	src/brogue/SeedCatalog.c:129	message	game message	yes	1	盟友	种子目录 CSV 中的状态值
+S2031	monster	src/brogue/SeedCatalog.c:131	message	game message	yes	1	怪物	种子目录 CSV 中的类别值
+S2032	gold pieces (%i piles)	src/brogue/SeedCatalog.c:183	message	game message	yes	1	金币（%i 堆）	种子目录 CSV 中的物品名
+S2033	"        %i gold pieces
+"	src/brogue/SeedCatalog.c:190	message	game message	yes	1	"        %i 枚金币
+"	
+S2034	"        %i gold pieces (%i piles)
+"	src/brogue/SeedCatalog.c:192	message	game message	yes	1	"        %i 枚金币（%i 堆）
+"	
+S2035	resurrection altar	src/brogue/SeedCatalog.c:227	message	game message	yes	1	复活祭坛	种子目录 CSV 中的物品名
+S2036	altar	src/brogue/SeedCatalog.c:227, src/brogue/SeedCatalog.c:244	message	game message	yes	2	祭坛	种子目录 CSV 中的类别值
+S2037	"        A resurrection altar (vault %s)
+"	src/brogue/SeedCatalog.c:231	message	game message	yes	1	"        一座复活祭坛（宝库 %s）
+"	
+S2038	commutation altar	src/brogue/SeedCatalog.c:244	message	game message	yes	1	转换祭坛	种子目录 CSV 中的物品名
+S2039	"        A commutation altar (vault %s)
+"	src/brogue/SeedCatalog.c:248	message	game message	yes	1	"        一座转换祭坛（宝库 %s）
+"	
+S2040	Starting seed must be 1+	src/brogue/SeedCatalog.c:263	message	game message	yes	1	起始种子必须大于等于 1	
+S2041	Depth must be between 1 and %d	src/brogue/SeedCatalog.c:268	message	game message	yes	1	层数须在 1 到 %d 之间	
+S2042	dungeon_version,seed,depth,quantity,category,kind,enchantment,runic,vault_number,opens_vault_number,carried_by_monster_name,ally_status_name,mutation_name	src/brogue/SeedCatalog.c:27	message	game message	yes	1		种子目录 CSV 表头（机器可读字段名），不译
+S2043	"Brogue seed catalog, seeds %llu to %llu, through depth %u.
+Generated with %s. Dungeons unchanged since %s.
+
+To play one of these seeds, select Play>New Seeded Game from the title screen.
+"	src/brogue/SeedCatalog.c:272	message	game message	yes	1	"Brogue 种子目录，种子 %llu 至 %llu，截至第 %u 层。
+生成工具：%s。地牢自 %s 起未变。
+
+要玩其中某个种子，请在标题画面选择 Play>New Seeded Game。
+"	新定术语：seed catalog 种子目录；菜单路径 Play>New Seeded Game 保留英文原名
+S2044	"Seed %llu:
+"	src/brogue/SeedCatalog.c:287	message	game message	yes	1	"种子 %llu：
+"	
+S2045	"Scanning seed %llu...
+"	src/brogue/SeedCatalog.c:289	message	game message	yes	1	"正在扫描种子 %llu…
+"	
+S2046	"    Depth %i:
+"	src/brogue/SeedCatalog.c:303	message	game message	yes	1	"    第 %i 层：
+"	
+S2047	"%s,%llu,%i,%i,%s,%s,%s,%s,%s,%s,%s,%s,%s
+"	src/brogue/SeedCatalog.c:40	message	game message	yes	1		纯格式串不译
+S2048	%s [%s]	src/brogue/SeedCatalog.c:47	message	game message	yes	1		纯格式串不译
+S2049	 (vault %i)	src/brogue/SeedCatalog.c:91	message	game message	yes	1	（宝库 %i）	
+S2050	 (opens vault %i)	src/brogue/SeedCatalog.c:97	message	game message	yes	1	（开启宝库 %i）	
+S2051	You fall into deep water, unharmed.	src/brogue/Time.c:1006	message	game message	yes	1	你掉进深水，安然无恙。	
+S2052	You are injured by the fall.	src/brogue/Time.c:1011	message	game message	yes	1	坠落使你受伤。	
+S2053	Killed by a fall	src/brogue/Time.c:1014	message	game message	yes	1	死于坠落	
+S2054	A strange force seizes you as you fall.	src/brogue/Time.c:1022	message	game message	yes	1	坠落时一股奇异力量抓住了你。	
+S2055	%s plunges out of sight!	src/brogue/Time.c:1376	message	game message	yes	1	%s坠入深处，不见踪影！	
+S2056	you plunge into %s!	src/brogue/Time.c:172	message	game message	yes	1	你坠入%s之中！	
+S2057	Killed by %s	src/brogue/Time.c:175, src/brogue/Time.c:318, src/brogue/Time.c:515	message	game message	yes	3	死于%s	
+S2058	you are now familiar enough with your %s to identify it.	src/brogue/Time.c:1786	message	game message	yes	1	你已足够熟悉你的%s，可以鉴定它了。	
+S2059	your %s has recharged.	src/brogue/Time.c:1851	message	game message	yes	1	你的%s已充能完毕。	
+S2060	an 	src/brogue/Time.c:186	message	game message	yes	1		代码内比较用常量（剥离冠词），不可译
+S2061	you are no longer on fire.	src/brogue/Time.c:1866	message	game message	yes	1	你身上的火熄灭了。	
+S2062	%s is consumed by the %s instantly!	src/brogue/Time.c:189	message	game message	yes	1	%s瞬间被%s吞没！	
+S2063	%s plummets from above and splatters against the ground!	src/brogue/Time.c:1929	message	game message	yes	1	%s从上方坠落，狠狠摔在地上！	
+S2064	%s falls from above and crashes to the ground!	src/brogue/Time.c:1935	message	game message	yes	1	%s从上方掉落，重重摔在地上！	
+S2065	%s swoops into the cavern from above.	src/brogue/Time.c:1940	message	game message	yes	1	%s从上方俯冲进洞穴。	
+S2066	your preternatural mental sensitivity fades.	src/brogue/Time.c:1983	message	game message	yes	1	你的心灵感应消退了。	
+S2067	the cloak of darkness lifts from your vision.	src/brogue/Time.c:1990	message	game message	yes	1	遮蔽视野的黑暗散去了。	
+S2068	your hallucinations fade.	src/brogue/Time.c:1996	message	game message	yes	1	你的幻觉消退了。	
+S2069	you are no longer levitating.	src/brogue/Time.c:2000	message	game message	yes	1	你不再浮空。	
+S2070	you no longer feel confused.	src/brogue/Time.c:2004	message	game message	yes	1	你不再感到混乱。	
+S2071	you feel less nauseous.	src/brogue/Time.c:2008	message	game message	yes	1	你的恶心感减轻了。	
+S2072	you can move again.	src/brogue/Time.c:2012	message	game message	yes	1	你又能动了。	
+S2073	your supernatural speed fades.	src/brogue/Time.c:2019	message	game message	yes	1	你的超常速度消退了。	
+S2074	your normal speed resumes.	src/brogue/Time.c:2026	message	game message	yes	1	你的速度恢复正常。	
+S2075	strength returns to your muscles as the weakening toxin wears off.	src/brogue/Time.c:2031	message	game message	yes	1	虚弱毒素消退，力量回到你的肌肉中。	
+S2076	you no longer feel immune to fire.	src/brogue/Time.c:2041	message	game message	yes	1	你不再感到免疫火焰。	
+S2077	you are no longer invisible.	src/brogue/Time.c:2068	message	game message	yes	1	你不再隐形。	
+S2078	you finish your detailed search of the area.	src/brogue/Time.c:2174	message	game message	yes	1	你完成了对这一带的细致搜索。	
+S2079	Starved to death	src/brogue/Time.c:2270	message	game message	yes	1	饿死	
+S2080	a pressure plate clicks underneath %s!	src/brogue/Time.c:229	message	game message	yes	1	压力板在%s脚下咔哒一响！	
+S2081	Burned to death	src/brogue/Time.c:2322	message	game message	yes	1	烧死	
+S2082	a pressure plate clicks!	src/brogue/Time.c:233	message	game message	yes	1	压力板咔哒一响！	
+S2083	Died from poison	src/brogue/Time.c:2333	message	game message	yes	1	中毒而死	
+S2084	you %s a%s %s	src/brogue/Time.c:2492	message	game message	yes	1	你%s%s%s	第 1 个 %s 由代码填入英文 see/sense，第 2 个为冠词 a/an 的 n（元音开头怪物名时）；中文无法正确显示，需代码层处理（翻译动词实参或改写调用）
+S2085	the runes on your %s gleam balefully.	src/brogue/Time.c:2522	message	game message	yes	1	你%s上的符文闪着凶光。	
+S2086	the runes on your %s glow protectively.	src/brogue/Time.c:2532	message	game message	yes	1	你%s上的符文发出庇护之光。	
+S2087	better head back to solid ground!	src/brogue/Time.c:2601	message	game message	yes	1	快回到坚实的地面！	
+S2088	you're past the point of no return!	src/brogue/Time.c:2605	message	game message	yes	1	你已越过无法回头的界线！	
+S2089	you are stuck fast in %s!	src/brogue/Time.c:286	message	game message	yes	1	你被%s牢牢困住了！	
+S2090	%s is stuck fast in %s!	src/brogue/Time.c:293	message	game message	yes	1	%s被%s牢牢困住了！	
+S2091	Your %s pulses and absorbs the damage.	src/brogue/Time.c:312	message	game message	yes	1	你的%s脉动着，吸收了伤害。	
+S2092	%s %s %s.	src/brogue/Time.c:332	message	game message	yes	1	%s%s%s。	三槽模板：依次为对象、死于/毁于（S2093/S2094）、原因
+S2093	dies in	src/brogue/Time.c:333	message	game message	yes	1	死于	
+S2094	is destroyed by	src/brogue/Time.c:333	message	game message	yes	1	毁于	
+S2095	%s engulfs %s.	src/brogue/Time.c:341	message	game message	yes	1	%s吞没了%s。	
+S2096	Your armor trembles and a pocket of clean air swirls around you.	src/brogue/Time.c:356, src/brogue/Time.c:507	message	game message	yes	2	你的防具微微震动，一团洁净空气环绕着你。	
+S2097	%s choke%s and gag%s on the overpowering stench of decay.	src/brogue/Time.c:374	message	game message	yes	1	%s被腐臭熏得%s咳%s嗽，干呕不止。	后两个 %s 为英文三单后缀 s（对象非玩家时），中文无对应，保留格式符会在句中多出 s，需代码层处理
+S2098	%s %s very confused!	src/brogue/Time.c:392	message	game message	yes	1	%s%s十分混乱！	第 2 个 %s 由代码填入英文 feel（玩家）/looks（怪物），中文无对应，保留会显示英文，需代码层处理
+S2099	%s %s paralyzed!	src/brogue/Time.c:406	message	game message	yes	1	%s%s被定住了！	第 2 个 %s 由代码填入英文 are（玩家）/is（怪物），中文无对应，保留会显示英文，需代码层处理
+S2100	you catch fire	src/brogue/Time.c:43	message	game message	yes	1	你着火了	
+S2101	the lichen's grasping tendrils poison %s.	src/brogue/Time.c:430	message	game message	yes	1	苔藓的卷须让%s中毒了。	新定术语：lichen 苔藓
+S2102	%s catches fire	src/brogue/Time.c:46	message	game message	yes	1	%s着火了	
+S2103	%s float%s away in the current!	src/brogue/Time.c:485	message	game message	yes	1	%s%s被水流冲走了！	第 2 个 %s 为英文三单后缀 s（单件物品时），中文无对应，保留会多出 s，需代码层处理
+S2104	%s dies.	src/brogue/Time.c:527	message	game message	yes	1	%s死了。	
+S2105	you feel much better.	src/brogue/Time.c:546	message	game message	yes	1	你感觉好多了。	
+S2106	A pocket of cool, clean air swirls around you.	src/brogue/Time.c:61	message	game message	yes	1	一团清凉洁净的空气环绕着你。	
+S2107	 and have no food	src/brogue/Time.c:809	message	game message	yes	1	，且没有食物	接在 S2108–S2110 的 %s 槽位后
+S2108	you are hungry%s.	src/brogue/Time.c:816	message	game message	yes	1	你饿了%s。	
+S2109	you feel weak with hunger%s.	src/brogue/Time.c:820	message	game message	yes	1	你饿得发虚%s。	
+S2110	you feel faint with hunger%s.	src/brogue/Time.c:824	message	game message	yes	1	你饿得发晕%s。	
+S2111	unable to control your hunger, you eat a %s.	src/brogue/Time.c:830	message	game message	yes	1	你饿得受不了，吃掉%s。	%s 由代码填入英文 mango/ration of food，需代码层翻译
+S2112	you are starving to death!	src/brogue/Time.c:842	message	game message	yes	1	你快要饿死了！	
+S2113	%s burn%s up!	src/brogue/Time.c:850	message	game message	yes	1	%s%s烧起来了！	第 2 个 %s 为英文三单后缀 s（单件物品时），中文无对应，保留会多出 s，需代码层处理
+S2114	 <%i%% health 	src/brogue/Time.c:900	message	game message	yes	1	 血量<%i%% 	状态栏显示，保留前后空格
+S2115	 >%i%% poisoned 	src/brogue/Time.c:914	message	game message	yes	1	 中毒>%i%% 	状态栏显示，保留前后空格
+S2116	 Fatally poisoned 	src/brogue/Time.c:916	message	game message	yes	1	 致命中毒 	
+S2117	you have developed a telepathic bond with your %s.	src/brogue/Time.c:945	message	game message	yes	1	你与你的%s建立了心灵感应。	
+S2118	You plunge downward!	src/brogue/Time.c:994	message	game message	yes	1	你向下坠落！	
+S2119	Choose a vorpal enemy:	src/brogue/Wizard.c:101	message	game message	yes	1	选择屠戮目标：	新定术语：vorpal enemy 屠戮目标（屠戮符文的目标怪物类别）
+S2120	No Runic	src/brogue/Wizard.c:149	message	game message	yes	1	无符文	
+S2121	Choose a runic:	src/brogue/Wizard.c:152	message	game message	yes	1	选择符文：	
+S2122	Create %s:	src/brogue/Wizard.c:192	message	game message	yes	1	创建%s：	
+S2123	How many enchants (%d to %d) [default %d]?	src/brogue/Wizard.c:234	message	game message	yes	1	附魔几次（%d 到 %d）[默认 %d]？	
+S2124	No mutation	src/brogue/Wizard.c:294	message	game message	yes	1	无变异	
+S2125	Choose a mutation:	src/brogue/Wizard.c:297	message	game message	yes	1	选择变异：	新定术语：mutation 变异
+S2126	%s - %s	src/brogue/Wizard.c:333, src/brogue/Wizard.c:335	message	game message	yes	2		纯格式串不译
+S2127	Create monster:	src/brogue/Wizard.c:342, src/brogue/Wizard.c:357	message	game message	yes	2	创建怪物：	
+S2128	Create %s where? Choose a visible wall.	src/brogue/Wizard.c:373	message	game message	yes	1	在哪里创建%s？选一面可见的墙。	
+S2129	Create %s where? Choose a visible unobstructed location.	src/brogue/Wizard.c:375	message	game message	yes	1	在哪里创建%s？选一个可见的空地。	
+S2130	-- Press space or click to continue --	src/brogue/Wizard.c:394	message	game message	yes	1	-- 按空格或点击继续 --	
+S2131	-- Touch anywhere to continue --	src/brogue/Wizard.c:394	message	game message	yes	1	-- 触摸任意处继续 --	
+S2132	Invalid location. %s	src/brogue/Wizard.c:394	message	game message	yes	1	位置无效。%s	
+S2133	Make the %s your ally?	src/brogue/Wizard.c:419	message	game message	yes	1	让%s成为你的盟友？	
+S2134	Allied %s created.	src/brogue/Wizard.c:422	message	game message	yes	1	盟友%s已创建。	
+S2135	%s created.	src/brogue/Wizard.c:424, src/brogue/Wizard.c:427	message	game message	yes	2	%s已创建。	
+S2136	Your pack is already full.	src/brogue/Wizard.c:448	message	game message	yes	1	你的背包已满。	
+S2137	Create item:	src/brogue/Wizard.c:457	message	game message	yes	1	创建物品：	
+S2138	.. and strike a tone of disappointment.	src/brogue/Wizard.c:480	message	game message	yes	1	……语气里透着失望。	接在 S2139 的 %s 槽位后，作找到金币消息的续句
+S2139	you found %i pieces of gold.%s	src/brogue/Wizard.c:480	message	game message	yes	1	你找到 %i 枚金币。%s	
+S2140	Identify the item?	src/brogue/Wizard.c:496	message	game message	yes	1	鉴定该物品？	
+S2141	Item	src/brogue/Wizard.c:512	message	game message	yes	1	物品	
+S2142	Monster	src/brogue/Wizard.c:513	message	game message	yes	1	怪物	
+S2143	Create:	src/brogue/Wizard.c:515	message	game message	yes	1	创建：	
+S2144	%c) %s	src/brogue/Wizard.c:60	message	game message	yes	1		纯格式串不译
+S2145	bulletBrogue	src/variants/GlobalsBulletBrogue.c:1003	message	game message	no	1		变体标识符，不译
+S2146	Guaranteed good runic or heavy weapon	src/variants/GlobalsBulletBrogue.c:624	message	game message	no	1	必出优质符文或重型武器	
+S2147	An overwhelming sense of peace... nah, not in this dungeon.	src/variants/GlobalsBulletBrogue.c:672	message	game message	no	1	一股压倒性的平静……得了吧，这地牢里可没有。	
+S2148	Explore 3 new depths with an ally.	src/variants/GlobalsBulletBrogue.c:95, src/variants/GlobalsRapidBrogue.c:96	message	game message	no	2	与一名盟友探索 3 个新楼层。	
+S2149	BB 1.1	src/variants/GlobalsBulletBrogue.c:988	message	game message	no	1		变体版本标识，不译
+S2150	An overwhelming sense of peace and tranquility settles upon you... then you see monsters. Doh.	src/variants/GlobalsRapidBrogue.c:662	message	game message	no	1	一股压倒性的安宁降临在你身上……然后你看见了怪物。唉。	
+S2151	RB 1.5	src/variants/GlobalsRapidBrogue.c:978	message	game message	no	1		变体版本标识，不译
+S2152	rapidBrogue	src/variants/GlobalsRapidBrogue.c:993	message	game message	no	1		变体标识符，不译
+S2509	s	src/brogue/Combat.c:680, src/brogue/Combat.c:681, src/brogue/Combat.c:1156, src/brogue/Items.c:1096, src/brogue/Items.c:1209 (+35 more)	message	english morphology marker	yes	40		英文复数标记 s，中文无对应，译为空串（41 处全是复数标记，已核对）
+S2525	n	src/brogue/Items.c:1701, src/brogue/Items.c:1966, src/brogue/Items.c:2190, src/brogue/Items.c:2194, src/brogue/RogueMain.c:1143 (+1 more)	message	english morphology marker	yes	6		英文不定冠词 an 的标记 n，中文无对应，译为空串
+S2534	 r	src/brogue/Items.c:6426	message	english morphology marker	yes	1		英文句首大小写标记（小写 r），中文无大小写，译为空串
+S2535	R	src/brogue/Items.c:6426	message	english morphology marker	yes	1		英文句首大小写标记（大写 R），中文无大小写，译为空串

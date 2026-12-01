@@ -1,0 +1,312 @@
+id	source	files	category	reason	in_windows_build	occurrences	zh	notes
+S2503	Rogue.h	src/brogue/Architect.c:24, src/brogue/Buttons.c:24, src/brogue/Combat.c:24, src/brogue/Dijkstra.c:26, src/brogue/Globals.c:44 (+20 more)	skip	path-like	yes	25		
+S2504	GlobalsBase.h	src/brogue/Architect.c:25, src/brogue/Buttons.c:25, src/brogue/Combat.c:25, src/brogue/Dijkstra.c:27, src/brogue/Globals.c:45 (+19 more)	skip	path-like	yes	24		
+S2505	Globals.h	src/brogue/Architect.c:26, src/brogue/Buttons.c:26, src/brogue/Combat.c:26, src/brogue/Dijkstra.c:28, src/brogue/Globals.c:46 (+16 more)	skip	path-like	yes	21		
+S2506		src/brogue/Buttons.c:141, src/brogue/Buttons.c:142, src/brogue/Combat.c:571, src/brogue/Combat.c:679, src/brogue/Combat.c:680 (+475 more)	skip	empty/whitespace	yes	480		
+S2507	"
+%s"	src/brogue/Combat.c:1316	skip	format-only	yes	1		
+S2508	a 	src/brogue/Combat.c:679, src/brogue/Time.c:184	skip	single char	yes	2		
+S2510	X	src/brogue/IO.c:294, src/brogue/IO.c:296, src/brogue/IO.c:302, src/brogue/IO.c:304	skip	single char	yes	4		
+S2511	 	src/brogue/IO.c:294, src/brogue/IO.c:296, src/brogue/IO.c:302, src/brogue/IO.c:304, src/brogue/IO.c:398 (+11 more)	skip	empty/whitespace	yes	16		
+S2512	%s	src/brogue/IO.c:3029, src/brogue/IO.c:3083, src/brogue/Items.c:1491, src/brogue/SeedCatalog.c:74, src/brogue/SeedCatalog.c:279 (+3 more)	skip	format-only	yes	8		
+S2513	.	src/brogue/IO.c:3094, src/brogue/Items.c:2650, src/brogue/Items.c:4037, src/brogue/Monsters.c:4820, src/brogue/RogueMain.c:1163 (+11 more)	skip	single char	yes	16		
+S2514	--MORE--	src/brogue/IO.c:3519, src/brogue/IO.c:3521, src/brogue/IO.c:3533, src/brogue/IO.c:3537	skip	cli flag	yes	4		
+S2515	        	src/brogue/IO.c:3535	skip	empty/whitespace	yes	1		
+S2516	                    	src/brogue/IO.c:3760, src/brogue/IO.c:3902, src/brogue/IO.c:4410, src/brogue/IO.c:4527, src/brogue/IO.c:4576 (+6 more)	skip	empty/whitespace	yes	11		
+S2517	+	src/brogue/IO.c:4210, src/brogue/IO.c:4606, src/brogue/Items.c:1470, src/brogue/Items.c:1504, src/brogue/Items.c:1641 (+1 more)	skip	single char	yes	6		
+S2518	-	src/brogue/IO.c:4213, src/brogue/MainMenu.c:1026, src/brogue/MainMenu.c:1027, src/brogue/RogueMain.c:1211, src/brogue/RogueMain.c:1377 (+1 more)	skip	single char	yes	6		
+S2519	      STARVING      	src/brogue/IO.c:4625	skip	constant-name	yes	1		
+S2520	%s%i	src/brogue/IO.c:4633	skip	format-only	yes	1		
+S2521	:                  	src/brogue/IO.c:4828, src/brogue/IO.c:4891	skip	single char	yes	2		
+S2522	""""	src/brogue/Items.c:1301, src/brogue/Items.c:1399	skip	single char	yes	2		
+S2523	%s%s	src/brogue/Items.c:1467, src/brogue/Items.c:1683, src/brogue/Items.c:1706, src/brogue/Items.c:1753, src/brogue/Items.c:1755 (+7 more)	skip	format-only	yes	12		
+S2524	%i 	src/brogue/Items.c:1695	skip	format-only	yes	1		
+S2526	%s 	src/brogue/Items.c:1750	skip	format-only	yes	1		
+S2527	UNI	src/brogue/Items.c:1801	skip	constant-name	yes	1		
+S2528	EU	src/brogue/Items.c:1802	skip	constant-name	yes	1		
+S2529	"
+
+"	src/brogue/Items.c:1918, src/brogue/Items.c:2548, src/brogue/Items.c:2555	skip	empty/whitespace	yes	3		
+S2530	a	src/brogue/Items.c:2043, src/brogue/Items.c:4410, src/brogue/Items.c:4427, src/brogue/Items.c:4448, src/brogue/Items.c:6336 (+4 more)	skip	single char	yes	9		
+S2531	. 	src/brogue/Items.c:2051, src/brogue/Items.c:2237, src/brogue/Items.c:2268, src/brogue/Items.c:2293	skip	single char	yes	4		
+S2532	  	src/brogue/Items.c:2928, src/brogue/Items.c:2958, src/brogue/Items.c:2964, src/brogue/Items.c:2972, src/brogue/Items.c:2979	skip	empty/whitespace	yes	5		
+S2533	, 	src/brogue/Items.c:4022, src/brogue/Items.c:4031, src/brogue/Items.c:6901, src/brogue/Monsters.c:4273	skip	single char	yes	4		
+S2536	"
+"	src/brogue/Items.c:645, src/brogue/Light.c:35, src/brogue/Light.c:48, src/brogue/Light.c:50	skip	empty/whitespace	yes	4		
+S2537	%s%s%s	src/brogue/Items.c:8023	skip	format-only	yes	1		
+S2538	    	src/brogue/Light.c:31	skip	empty/whitespace	yes	1		
+S2539	%i	src/brogue/Light.c:33, src/brogue/Light.c:45, src/brogue/MainMenu.c:1029, src/brogue/MainMenu.c:1032, src/brogue/SeedCatalog.c:63 (+5 more)	skip	format-only	yes	10		
+S2540	%-30s%s%16s%16s	src/brogue/MainMenu.c:1034	skip	format-only	yes	1		
+S2541	%-30s%s%32i	src/brogue/MainMenu.c:1043, src/brogue/MainMenu.c:1046	skip	format-only	yes	2		
+S2542	     OK     	src/brogue/MainMenu.c:644	skip	constant-name	yes	1		
+S2543	...	src/brogue/MainMenu.c:755	skip	numeric	yes	1		
+S2544	     *     	src/brogue/MainMenu.c:782, src/brogue/MainMenu.c:796	skip	single char	yes	2		
+S2545	%-30s%16s%16s	src/brogue/MainMenu.c:983	skip	format-only	yes	1		
+S2546	%-30s%s%16i%16i	src/brogue/MainMenu.c:986, src/brogue/MainMenu.c:989, src/brogue/MainMenu.c:995, src/brogue/MainMenu.c:998, src/brogue/MainMenu.c:1001 (+5 more)	skip	format-only	yes	10		
+S2547	%-30s%s%16.1f%16.1f	src/brogue/MainMenu.c:992, src/brogue/MainMenu.c:1023	skip	format-only	yes	2		
+S2548	'	src/brogue/Monsters.c:4216	skip	single char	yes	1		
+S2549	&	src/brogue/Monsters.c:4328, src/brogue/Monsters.c:4340, src/brogue/Monsters.c:4352, src/brogue/Monsters.c:4364	skip	single char	yes	4		
+S2550	"     %s
+     "	src/brogue/Monsters.c:4504	skip	format-only	yes	1		
+S2551	"
+     "	src/brogue/Monsters.c:4514, src/brogue/Monsters.c:4776, src/brogue/Monsters.c:4787	skip	empty/whitespace	yes	3		
+S2552	ERROR	src/brogue/Recordings.c:1390	skip	constant-name	yes	1		
+S2553	w	src/brogue/Recordings.c:1452, src/platform/platformdependent.c:276, src/platform/platformdependent.c:411, src/platform/platformdependent.c:521	skip	single char	yes	4		
+S2554	r	src/brogue/Recordings.c:390, src/platform/platformdependent.c:338, src/platform/platformdependent.c:342, src/platform/platformdependent.c:368, src/platform/platformdependent.c:518 (+1 more)	skip	single char	yes	6		
+S2555	GlobalsBrogue.h	src/brogue/RogueMain.c:27, src/variants/GlobalsBrogue.c:41	skip	path-like	yes	2		
+S2556	GlobalsRapidBrogue.h	src/brogue/RogueMain.c:28, src/variants/GlobalsRapidBrogue.c:41	skip	path-like	yes	2		
+S2557	GlobalsBulletBrogue.h	src/brogue/RogueMain.c:29	skip	path-like	yes	1		
+S2558	"        %s%s%s
+"	src/brogue/SeedCatalog.c:110	skip	format-only	yes	1		
+S2559	"        %s%s
+"	src/brogue/SeedCatalog.c:140	skip	format-only	yes	1		
+S2560	"%s
+"	src/brogue/SeedCatalog.c:280	skip	format-only	yes	1		
+S2561	%d	src/brogue/Wizard.c:240, src/brogue/Wizard.c:241	skip	format-only	yes	2		
+S2562	platform.h	src/platform/curses-platform.c:6, src/platform/main.c:3, src/platform/null-platform.c:1, src/platform/platformdependent.c:32, src/platform/sdl2-platform.c:7 (+2 more)	skip	path-like	no	7		
+S2563	term.h	src/platform/curses-platform.c:7, src/platform/term.c:2	skip	path-like	no	2		
+S2564	--scores	src/platform/main.c:114	skip	cli flag	yes	1		
+S2565	--seed	src/platform/main.c:120	skip	cli flag	yes	1		
+S2566	-s	src/platform/main.c:120	skip	cli flag	yes	1		
+S2567	-n	src/platform/main.c:135	skip	cli flag	yes	1		
+S2568	--open	src/platform/main.c:144	skip	cli flag	yes	1		
+S2569	-o	src/platform/main.c:144	skip	cli flag	yes	1		
+S2570	--view	src/platform/main.c:159	skip	cli flag	yes	1		
+S2571	-v	src/platform/main.c:159	skip	cli flag	yes	1		
+S2572	--variant	src/platform/main.c:174	skip	cli flag	yes	1		
+S2573	-vn	src/platform/main.c:187	skip	cli flag	yes	1		
+S2574	--print-seed-catalog	src/platform/main.c:205	skip	cli flag	yes	1		
+S2575	--version	src/platform/main.c:235	skip	cli flag	yes	1		
+S2576	-V	src/platform/main.c:235	skip	cli flag	yes	1		
+S2577	--help	src/platform/main.c:240	skip	cli flag	yes	1		
+S2578	-h	src/platform/main.c:240	skip	cli flag	yes	1		
+S2579	--graphics	src/platform/main.c:245	skip	cli flag	yes	1		
+S2580	-G	src/platform/main.c:245	skip	cli flag	yes	1		
+S2581	--hybrid	src/platform/main.c:250	skip	cli flag	yes	1		
+S2582	-H	src/platform/main.c:250	skip	cli flag	yes	1		
+S2583	--csv	src/platform/main.c:255	skip	cli flag	yes	1		
+S2584	--size	src/platform/main.c:261	skip	cli flag	yes	1		
+S2585	--full-screen	src/platform/main.c:274	skip	cli flag	yes	1		
+S2586	-F	src/platform/main.c:274	skip	cli flag	yes	1		
+S2587	--no-gpu	src/platform/main.c:279	skip	cli flag	yes	1		
+S2588	--term	src/platform/main.c:286	skip	cli flag	yes	1		
+S2589	-t	src/platform/main.c:286	skip	cli flag	yes	1		
+S2590	--server-mode	src/platform/main.c:293	skip	cli flag	yes	1		
+S2591	--stealth	src/platform/main.c:301	skip	cli flag	yes	1		
+S2592	-S	src/platform/main.c:301	skip	cli flag	yes	1		
+S2593	--no-effects	src/platform/main.c:306	skip	cli flag	yes	1		
+S2594	-E	src/platform/main.c:306	skip	cli flag	yes	1		
+S2595	--wizard	src/platform/main.c:311	skip	cli flag	yes	1		
+S2596	-W	src/platform/main.c:311	skip	cli flag	yes	1		
+S2597	--hide-seed	src/platform/main.c:316	skip	cli flag	yes	1		
+S2598	--data-dir	src/platform/main.c:321	skip	cli flag	yes	1		
+S2599	"%s%s
+
+"	src/platform/main.c:57	skip	format-only	yes	1		
+S2600	HighScores.txt	src/platform/platformdependent.c:323	skip	path-like	yes	1		
+S2601	keymap.txt	src/platform/platformdependent.c:368	skip	path-like	yes	1		
+S2602	RunHistory.txt	src/platform/platformdependent.c:479	skip	path-like	yes	1		
+S2603	./	src/platform/platformdependent.c:651	skip	path-like	yes	1		
+S2604	tiles.h	src/platform/sdl2-platform.c:8, src/platform/tiles.c:5	skip	path-like	yes	2		
+S2605	TERM	src/platform/term.c:165	skip	constant-name	yes	1		
+S2606	%c	src/platform/term.c:583	skip	format-only	yes	1		
+S2607	COLORTERM	src/platform/term.c:75	skip	constant-name	yes	1		
+S2608	NONE	src/platform/term.c:758	skip	constant-name	yes	1		
+S2609	TAB	src/platform/term.c:760	skip	constant-name	yes	1		
+S2610	ENTER	src/platform/term.c:761	skip	constant-name	yes	1		
+S2611	RETURN	src/platform/term.c:762	skip	constant-name	yes	1		
+S2612	SPACE	src/platform/term.c:763	skip	constant-name	yes	1		
+S2613	ESC	src/platform/term.c:765	skip	constant-name	yes	1		
+S2614	ESCAPE	src/platform/term.c:766	skip	constant-name	yes	1		
+S2615	BREAK	src/platform/term.c:768	skip	constant-name	yes	1		
+S2616	SRESET	src/platform/term.c:769	skip	constant-name	yes	1		
+S2617	RESET	src/platform/term.c:770	skip	constant-name	yes	1		
+S2618	DOWN	src/platform/term.c:771	skip	constant-name	yes	1		
+S2619	UP	src/platform/term.c:772	skip	constant-name	yes	1		
+S2620	LEFT	src/platform/term.c:773	skip	constant-name	yes	1		
+S2621	RIGHT	src/platform/term.c:774	skip	constant-name	yes	1		
+S2622	HOME	src/platform/term.c:775	skip	constant-name	yes	1		
+S2623	BACKSPACE	src/platform/term.c:776	skip	constant-name	yes	1		
+S2624	F1	src/platform/term.c:777	skip	constant-name	yes	1		
+S2625	F2	src/platform/term.c:778	skip	constant-name	yes	1		
+S2626	F3	src/platform/term.c:779	skip	constant-name	yes	1		
+S2627	F4	src/platform/term.c:780	skip	constant-name	yes	1		
+S2628	F5	src/platform/term.c:781	skip	constant-name	yes	1		
+S2629	F6	src/platform/term.c:782	skip	constant-name	yes	1		
+S2630	F7	src/platform/term.c:783	skip	constant-name	yes	1		
+S2631	F8	src/platform/term.c:784	skip	constant-name	yes	1		
+S2632	F9	src/platform/term.c:785	skip	constant-name	yes	1		
+S2633	F10	src/platform/term.c:786	skip	constant-name	yes	1		
+S2634	F11	src/platform/term.c:787	skip	constant-name	yes	1		
+S2635	F12	src/platform/term.c:788	skip	constant-name	yes	1		
+S2636	DL	src/platform/term.c:789	skip	constant-name	yes	1		
+S2637	IL	src/platform/term.c:790	skip	constant-name	yes	1		
+S2638	DC	src/platform/term.c:791	skip	constant-name	yes	1		
+S2639	DEL	src/platform/term.c:792	skip	constant-name	yes	1		
+S2640	DELETE	src/platform/term.c:793	skip	constant-name	yes	1		
+S2641	IC	src/platform/term.c:794	skip	constant-name	yes	1		
+S2642	EIC	src/platform/term.c:795	skip	constant-name	yes	1		
+S2643	CLEAR	src/platform/term.c:796	skip	constant-name	yes	1		
+S2644	EOS	src/platform/term.c:797	skip	constant-name	yes	1		
+S2645	EOL	src/platform/term.c:798	skip	constant-name	yes	1		
+S2646	SF	src/platform/term.c:799	skip	constant-name	yes	1		
+S2647	SR	src/platform/term.c:800	skip	constant-name	yes	1		
+S2648	PGUP	src/platform/term.c:802	skip	constant-name	yes	1		
+S2649	PGDN	src/platform/term.c:803	skip	constant-name	yes	1		
+S2650	PAGEDOWN	src/platform/term.c:804	skip	constant-name	yes	1		
+S2651	PAGEUP	src/platform/term.c:805	skip	constant-name	yes	1		
+S2652	NPAGE	src/platform/term.c:806	skip	constant-name	yes	1		
+S2653	PPAGE	src/platform/term.c:807	skip	constant-name	yes	1		
+S2654	STAB	src/platform/term.c:809	skip	constant-name	yes	1		
+S2655	CTAB	src/platform/term.c:810	skip	constant-name	yes	1		
+S2656	CATAB	src/platform/term.c:811	skip	constant-name	yes	1		
+S2657	PRINT	src/platform/term.c:813	skip	constant-name	yes	1		
+S2658	LL	src/platform/term.c:814	skip	constant-name	yes	1		
+S2659	A1	src/platform/term.c:815	skip	constant-name	yes	1		
+S2660	A3	src/platform/term.c:816	skip	constant-name	yes	1		
+S2661	B2	src/platform/term.c:817	skip	constant-name	yes	1		
+S2662	C1	src/platform/term.c:818	skip	constant-name	yes	1		
+S2663	C3	src/platform/term.c:819	skip	constant-name	yes	1		
+S2664	BTAB	src/platform/term.c:820	skip	constant-name	yes	1		
+S2665	BEG	src/platform/term.c:821	skip	constant-name	yes	1		
+S2666	CANCEL	src/platform/term.c:822	skip	constant-name	yes	1		
+S2667	CLOSE	src/platform/term.c:823	skip	constant-name	yes	1		
+S2668	COMMAND	src/platform/term.c:824	skip	constant-name	yes	1		
+S2669	COPY	src/platform/term.c:825	skip	constant-name	yes	1		
+S2670	CREATE	src/platform/term.c:826	skip	constant-name	yes	1		
+S2671	END	src/platform/term.c:827	skip	constant-name	yes	1		
+S2672	EXIT	src/platform/term.c:828	skip	constant-name	yes	1		
+S2673	FIND	src/platform/term.c:829	skip	constant-name	yes	1		
+S2674	HELP	src/platform/term.c:830	skip	constant-name	yes	1		
+S2675	MARK	src/platform/term.c:831	skip	constant-name	yes	1		
+S2676	MESSAGE	src/platform/term.c:832	skip	constant-name	yes	1		
+S2677	MOVE	src/platform/term.c:833	skip	constant-name	yes	1		
+S2678	NEXT	src/platform/term.c:834	skip	constant-name	yes	1		
+S2679	OPEN	src/platform/term.c:835	skip	constant-name	yes	1		
+S2680	OPTIONS	src/platform/term.c:836	skip	constant-name	yes	1		
+S2681	PREVIOUS	src/platform/term.c:837	skip	constant-name	yes	1		
+S2682	REDO	src/platform/term.c:838	skip	constant-name	yes	1		
+S2683	REFERENCE	src/platform/term.c:839	skip	constant-name	yes	1		
+S2684	REFRESH	src/platform/term.c:840	skip	constant-name	yes	1		
+S2685	REPLACE	src/platform/term.c:841	skip	constant-name	yes	1		
+S2686	RESTART	src/platform/term.c:842	skip	constant-name	yes	1		
+S2687	RESUME	src/platform/term.c:843	skip	constant-name	yes	1		
+S2688	SAVE	src/platform/term.c:844	skip	constant-name	yes	1		
+S2689	SBEG	src/platform/term.c:845	skip	constant-name	yes	1		
+S2690	SCANCEL	src/platform/term.c:846	skip	constant-name	yes	1		
+S2691	SCOMMAND	src/platform/term.c:847	skip	constant-name	yes	1		
+S2692	SCOPY	src/platform/term.c:848	skip	constant-name	yes	1		
+S2693	SCREATE	src/platform/term.c:849	skip	constant-name	yes	1		
+S2694	SDC	src/platform/term.c:850	skip	constant-name	yes	1		
+S2695	SDL	src/platform/term.c:851	skip	constant-name	yes	1		
+S2696	SELECT	src/platform/term.c:852	skip	constant-name	yes	1		
+S2697	SEND	src/platform/term.c:853	skip	constant-name	yes	1		
+S2698	SEOL	src/platform/term.c:854	skip	constant-name	yes	1		
+S2699	SEXIT	src/platform/term.c:855	skip	constant-name	yes	1		
+S2700	SFIND	src/platform/term.c:856	skip	constant-name	yes	1		
+S2701	SHELP	src/platform/term.c:857	skip	constant-name	yes	1		
+S2702	SHOME	src/platform/term.c:858	skip	constant-name	yes	1		
+S2703	SIC	src/platform/term.c:859	skip	constant-name	yes	1		
+S2704	SLEFT	src/platform/term.c:860	skip	constant-name	yes	1		
+S2705	SMESSAGE	src/platform/term.c:861	skip	constant-name	yes	1		
+S2706	SMOVE	src/platform/term.c:862	skip	constant-name	yes	1		
+S2707	SNEXT	src/platform/term.c:863	skip	constant-name	yes	1		
+S2708	SOPTIONS	src/platform/term.c:864	skip	constant-name	yes	1		
+S2709	SPREVIOUS	src/platform/term.c:865	skip	constant-name	yes	1		
+S2710	SPRINT	src/platform/term.c:866	skip	constant-name	yes	1		
+S2711	SREDO	src/platform/term.c:867	skip	constant-name	yes	1		
+S2712	SREPLACE	src/platform/term.c:868	skip	constant-name	yes	1		
+S2713	SRIGHT	src/platform/term.c:869	skip	constant-name	yes	1		
+S2714	SRSUME	src/platform/term.c:870	skip	constant-name	yes	1		
+S2715	SSAVE	src/platform/term.c:871	skip	constant-name	yes	1		
+S2716	SSUSPEND	src/platform/term.c:872	skip	constant-name	yes	1		
+S2717	SUNDO	src/platform/term.c:873	skip	constant-name	yes	1		
+S2718	SUSPEND	src/platform/term.c:874	skip	constant-name	yes	1		
+S2719	UNDO	src/platform/term.c:875	skip	constant-name	yes	1		
+S2720	MOUSE	src/platform/term.c:876	skip	constant-name	yes	1		
+S2721	RESIZE	src/platform/term.c:877	skip	constant-name	yes	1		
+S2722	%s/assets/tiles.png	src/platform/tiles.c:448	skip	file path	yes	1		
+S2723	%s/assets/tiles.bin	src/platform/tiles.c:472	skip	file path	yes	1		
+S2724	%s/assets/icon.png	src/platform/tiles.c:762	skip	file path	yes	1		
+S2725	brogue-web.txt	src/platform/web-platform.c:74	skip	path-like	no	1		
+S2726	"                                                                    \
+                                                                    \
+                                                                    \
+                                                                    \
+                                                                    \
+                                                                    \
+                                                                    \
+########  ########      ######         ######  ####    ### #########\
+ ##   ###  ##   ###   ##     ###     ##     ##  ##      #   ##     #\
+ ##    ##  ##    ##  ##       ###   ##       #  ##      #   ##     #\
+ ##    ##  ##    ##  #    #    ##   #        #  ##      #   ##      \
+ ##    ##  ##    ## ##   ##     ## ##           ##      #   ##    # \
+ ##   ##   ##   ##  ##   ###    ## ##           ##      #   ##    # \
+ ######    ## ###   ##   ####   ## ##           ##      #   ####### \
+ ##    ##  ##  ##   ##   ####   ## ##           ##      #   ##    # \
+ ##     ## ##   ##  ##    ###   ## ##     ##### ##      #   ##    # \
+ ##     ## ##   ##  ###    ##   ## ###      ##  ##      #   ##      \
+ ##     ## ##    ##  ##    #    #   ##      ##  ##      #   ##      \
+ ##     ## ##    ##  ###       ##   ###     ##  ###     #   ##     #\
+ ##    ##  ##     ##  ###     ##     ###   ###   ###   #    ##     #\
+########  ####    ###   ######         ####       #####    #########\
+                          ##                                        \
+                      ##########                                    \
+                          ##                                        \
+                          ##                                        \
+                         ####                                       "	src/variants/GlobalsBrogue.c:952	skip	ascii art	yes	1		
+S2727	CE 	src/variants/GlobalsBrogue.c:955, src/variants/GlobalsBrogue.c:959, src/variants/GlobalsBrogue.c:970	skip	constant-name	yes	3		
+S2728	"              ######  ##   ## ##      ##      ####### ######        \
+              ##   ## ##   ## ##      ##      ##        ##          \
+              ######  ##   ## ##      ##      ######    ##          \
+              ##   ## ##   ## ##      ##      ##        ##          \
+              ######  ####### ####### ####### #######   ##          \
+                                                                    \
+                                                                    \
+########  ########      ######         ######  ####    ### #########\
+ ##   ###  ##   ###   ##     ###     ##     ##  ##      #   ##     #\
+ ##    ##  ##    ##  ##       ###   ##       #  ##      #   ##     #\
+ ##    ##  ##    ##  #    #    ##   #        #  ##      #   ##      \
+ ##    ##  ##    ## ##   ##     ## ##           ##      #   ##    # \
+ ##   ##   ##   ##  ##   ###    ## ##           ##      #   ##    # \
+ ######    ## ###   ##   ####   ## ##           ##      #   ####### \
+ ##    ##  ##  ##   ##   ####   ## ##           ##      #   ##    # \
+ ##     ## ##   ##  ##    ###   ## ##     ##### ##      #   ##    # \
+ ##     ## ##   ##  ###    ##   ## ###      ##  ##      #   ##      \
+ ##     ## ##    ##  ##    #    #   ##      ##  ##      #   ##      \
+ ##     ## ##    ##  ###       ##   ###     ##  ###     #   ##     #\
+ ##    ##  ##     ##  ###     ##     ###   ###   ###   #    ##     #\
+########  ####    ###   ######         ####       #####    #########\
+                          ##                                        \
+                      ##########                                    \
+                          ##                                        \
+                          ##                                        \
+                         ####                                       "	src/variants/GlobalsBulletBrogue.c:962	skip	ascii art	no	1		
+S2729	BB 	src/variants/GlobalsBulletBrogue.c:969, src/variants/GlobalsBulletBrogue.c:973, src/variants/GlobalsBulletBrogue.c:984	skip	constant-name	no	3		
+S2730	"                ######   #####  ######  ## ######                   \
+                ##   ## ##   ## ##   ## ## ##   ##                  \
+                ######  ####### ######  ## ##   ##                  \
+                ##   ## ##   ## ##      ## ##   ##                  \
+                ##   ## ##   ## ##      ## ######                   \
+                                                                    \
+                                                                    \
+########  ########      ######         ######  ####    ### #########\
+ ##   ###  ##   ###   ##     ###     ##     ##  ##      #   ##     #\
+ ##    ##  ##    ##  ##       ###   ##       #  ##      #   ##     #\
+ ##    ##  ##    ##  #    #    ##   #        #  ##      #   ##      \
+ ##    ##  ##    ## ##   ##     ## ##           ##      #   ##    # \
+ ##   ##   ##   ##  ##   ###    ## ##           ##      #   ##    # \
+ ######    ## ###   ##   ####   ## ##           ##      #   ####### \
+ ##    ##  ##  ##   ##   ####   ## ##           ##      #   ##    # \
+ ##     ## ##   ##  ##    ###   ## ##     ##### ##      #   ##    # \
+ ##     ## ##   ##  ###    ##   ## ###      ##  ##      #   ##      \
+ ##     ## ##    ##  ##    #    #   ##      ##  ##      #   ##      \
+ ##     ## ##    ##  ###       ##   ###     ##  ###     #   ##     #\
+ ##    ##  ##     ##  ###     ##     ###   ###   ###   #    ##     #\
+########  ####    ###   ######         ####       #####    #########\
+                          ##                                        \
+                      ##########                                    \
+                          ##                                        \
+                          ##                                        \
+                         ####                                       "	src/variants/GlobalsRapidBrogue.c:952	skip	ascii art	no	1		
+S2731	RB 	src/variants/GlobalsRapidBrogue.c:959, src/variants/GlobalsRapidBrogue.c:963, src/variants/GlobalsRapidBrogue.c:974	skip	constant-name	no	3		
