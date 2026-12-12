@@ -1250,7 +1250,7 @@ S1112	"
 
 When used, the charm will emit a wave of anti-magic up to %i spaces away, negating all magical effects on you and on creatures and dropped items in your field of view. It will recharge in %i turns. (If the charm is enchanted, it will reach up to %i spaces and recharge in %i turns.)"	src/brogue/Items.c:2745	data	game data table	yes	1	"
 
-使用时，护符将释放一道反魔法波，范围至多%i格，清除你及视野内生物与掉落物品上的全部魔法效果。%i回合后可再次使用。（若护符经过附魔，范围可达%i格，%i回合后可再次使用。)"	
+使用时，护符将释放一道反魔法波，范围至多%i格，清除你及视野内生物与掉落物品上的全部魔法效果。%i回合后可再次使用。（若护符经过附魔，范围可达%i格，%i回合后可再次使用。）"	
 S1113	Your pack is empty!	src/brogue/Items.c:2821, src/brogue/Items.c:3141	data	game data table	yes	2	你的背包是空的！	
 S1114	 %c%c %s* %s* %s%s%s%s	src/brogue/Items.c:2914	data	game data table	yes	1		纯格式串不译
 S1115	 (in hand) 	src/brogue/Items.c:2922, src/brogue/Items.c:2933	data	game data table	yes	2	（手中）	
@@ -1887,7 +1887,7 @@ S1697	"
      在%s当前血量下，支配魔杖必定成功。"	
 S1698	"
      A wand of domination will have a %i%% chance of success at %s current health level."	src/brogue/Monsters.c:4237	message	game message	yes	1	"
-     在%s当前血量下，支配魔杖有 %i%% 的成功率。"	
+     支配魔杖有 %i%% 的成功率（在%s当前血量下）。"	
 S1699	has a rare mutation	src/brogue/Monsters.c:4292	message	game message	yes	1	有罕见变异	
 S1700	&attacks quickly	src/brogue/Monsters.c:4299	message	game message	yes	1	&攻击迅速	
 S1701	&attacks slowly	src/brogue/Monsters.c:4301	message	game message	yes	1	&攻击缓慢	
@@ -3266,3 +3266,67 @@ S2730	"                ######   #####  ######  ## ######                   \
                          ####                                       "	src/variants/GlobalsRapidBrogue.c:952	skip	ascii art	no	1		
 S2731	RB 	src/variants/GlobalsRapidBrogue.c:959, src/variants/GlobalsRapidBrogue.c:963, src/variants/GlobalsRapidBrogue.c:974	skip	constant-name	no	3		
 S2732	Press space to play again.	src/platform/PlatformDefines.h:28	platform	platform file	yes	1	按空格键再玩一次。	
+S2733	Mirror Image		data	upstream v1.16	yes		镜像分身	v1.16 新增/改动
+S2734	Clone yourself.		data	upstream v1.16	yes		克隆你自己。	v1.16 新增/改动
+S2735	Esoteric		data	upstream v1.16	yes		秘传	v1.16 新增/改动
+S2736	Teach an allied kraken to fly.		data	upstream v1.16	yes		教一只盟友海怪飞行。	v1.16 新增/改动
+S2737	This ceremonial shielding magic will permanently proof your equipped armor against degradation by acid and remove any curses on it.		data	upstream v1.16	yes		这种仪式护盾魔法能使你装备的防具永久免于酸蚀，并解除其上的诅咒。	v1.16 新增/改动
+S2738	This ceremonial shielding magic will permanently proof your equipped weapon against degradation by acid and remove any curses on it.		data	upstream v1.16	yes		这种仪式护盾魔法能使你装备的武器永久免于酸蚀，并解除其上的诅咒。	v1.16 新增/改动
+S2739	             F2  ****take a screenshot (when available)		ui	upstream v1.16	yes		             F2  ****截图（可用时）	v1.16 新增/改动
+S2740	 h or left arrow: ****rewind one turn (shift for 5 turns; control for 20)		ui	upstream v1.16	yes		h 或左方向键：****后退一回合（按 shift 后退 5 回合，按 control 后退 20 回合）	v1.16 新增/改动
+S2741	Recording ended prematurely.		message	upstream v1.16	yes		录像提前结束。	v1.16 新增/改动
+S2742	"Recording ended prematurely at location %li! Turn number %li.
+"		message	upstream v1.16	yes		"录像在位置 %li 提前结束！回合数 %li。
+"	v1.16 新增/改动
+S2743	"
+Recording ended prematurely at location %li."		message	upstream v1.16	yes		"
+录像在位置 %li 提前结束。"	v1.16 新增/改动
+S2744	A strange force rejects your loot.		message	upstream v1.16	yes		一股奇异的力量拒绝了你的战利品。	v1.16 新增/改动
+S2745	A strange force seizes The Warden of Yendor as it falls.		message	upstream v1.16	yes		一股奇异的力量在护符守卫坠落时攫住了它。	v1.16 新增/改动
+S2746	"%s %s that hits for %i-%i damage, typically hits for %i%% of your current health, and at worst, could defeat you in %i hit%s.
+     "		message	upstream v1.16	yes		"%s%s，造成%i-%i点伤害，通常相当于你当前血量的%i%%，最糟可在%i击%s内击败你。
+     "	v1.16 新增/改动
+S2748	"ERROR: Value '%d' not valid for field '%s'.
+"		platform	upstream v1.16	yes		"错误：值 '%d' 对字段 '%s' 无效。
+"	v1.16 新增/改动
+S2749	"ERROR: Invalid type for field '%s'.
+"		platform	upstream v1.16	yes		"错误：字段 '%s' 的类型无效。
+"	v1.16 新增/改动
+S2750	"ERROR: String '%s' not valid for field '%s'.
+"		platform	upstream v1.16	yes		"错误：字符串 '%s' 对字段 '%s' 无效。
+"	v1.16 新增/改动
+S2751	"ERROR: Unknown field type for field '%s', ignoring.
+"		platform	upstream v1.16	yes		"错误：字段 '%s' 的类型未知，已忽略。
+"	v1.16 新增/改动
+S2752	"ERROR: Failed to read config file.
+"		platform	upstream v1.16	yes		"错误：读取配置文件失败。
+"	v1.16 新增/改动
+S2753	"ERROR: Failed to read entire file.  Attempting to continue.
+"		platform	upstream v1.16	yes		"错误：未能读完整份文件。尝试继续。
+"	v1.16 新增/改动
+S2754	"ERROR: Failed to create or open config file for writing.
+"		platform	upstream v1.16	yes		"错误：创建或打开配置文件以供写入失败。
+"	v1.16 新增/改动
+S2755	"
+JSON Format Error! Defect detected starting here: 
+%s
+"		platform	upstream v1.16	yes		"
+JSON 格式错误！缺陷始于此处：
+%s
+"	v1.16 新增/改动
+S2756	"
+Failed to parse JSON.
+"		platform	upstream v1.16	yes		"
+解析 JSON 失败。
+"	v1.16 新增/改动
+S2757	"Config file renamed to '%s'.
+"		platform	upstream v1.16	yes		"配置文件已重命名为 '%s'。
+"	v1.16 新增/改动
+S2758	Error renaming config file!		platform	upstream v1.16	yes		重命名配置文件出错！	v1.16 新增/改动
+S2759	"
+Problem! Monster trying to move outside the map."		message	upstream v1.16	yes		"
+问题！怪物试图移动到地图之外。"	v1.16 新增/改动
+S2760	%s has an armor rating of %s%.2f%s. 		data	upstream v1.16	yes		%s的护甲值为%s%.2f%s。	v1.16 新增/改动
+S2761	Wearing the %s%s will result in an armor rating of %s%.2f%s. 		data	upstream v1.16	yes		穿戴%s%s后，护甲值为%s%.2f%s。	v1.16 新增/改动
+S2762	It		message	upstream v1.16	yes		它	v1.16 新增/改动
+S2763	If it has no hidden properties, it		message	upstream v1.16	yes		若它没有隐藏属性，它	v1.16 新增/改动
