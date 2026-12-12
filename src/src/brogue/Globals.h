@@ -107,7 +107,7 @@ extern char itemWoods[NUMBER_ITEM_WOODS][30];
 extern char itemMetals[NUMBER_ITEM_METALS][30];
 extern char itemGems[NUMBER_ITEM_GEMS][30];
 
-extern const char itemCategoryNames[NUMBER_ITEM_CATEGORIES][11];
+extern const char itemCategoryNames[NUMBER_ITEM_CATEGORIES][20];
 extern const char titlePhonemes[NUMBER_TITLE_PHONEMES][30];
 extern const char itemColorsRef[NUMBER_ITEM_COLORS][30];
 extern const char itemWoodsRef[NUMBER_ITEM_WOODS][30];
