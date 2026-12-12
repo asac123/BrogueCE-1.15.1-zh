@@ -94,3 +94,9 @@ python3 tools/subset-font.py       # 按翻译用字生成子集字体
 ## 许可证
 
 本项目遵循 [AGPL-3.0](src/LICENSE.txt)，与上游 Brogue CE 一致。
+
+## 赞赏
+
+如果这个中文版对你有帮助，欢迎赞赏支持维护：
+
+- EVM 钱包（ETH / USDT 等）：`0x207e3b7a462ecb8dffaed546e0e7795b8885d249`
