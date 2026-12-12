@@ -1,5 +1,5 @@
 #!/bin/bash
-# Build Brogue CE 1.15.1 for Windows (x86_64) via mingw-w64 cross-compiler.
+# Build Brogue CE 1.16 for Windows (x86_64) via mingw-w64 cross-compiler.
 #
 # Default: builds the LOCALIZED (Chinese) version.
 #   1. Runs tools/apply-translation.py to regenerate src-zh/ from src/

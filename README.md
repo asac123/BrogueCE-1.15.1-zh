@@ -1,12 +1,12 @@
-# Brogue CE 1.15.1 中文版（Windows）
+# Brogue CE 1.16 中文版（Windows）
 
-Brogue CE 1.15.1 的 Windows 中文版。地牢探险 Roguelike，中文界面，物品、怪物名中英对照，边玩边学英文单词。
+Brogue CE 1.16 的 Windows 中文版。地牢探险 Roguelike，中文界面，物品、怪物名中英对照，边玩边学英文单词。
 
-> Brogue CE 是经典 Roguelike 游戏 Brogue 的社区续作（Community Edition）。本项目在 Brogue CE 1.15.1 基础上做了完整中文翻译与中文显示支持。
+> Brogue CE 是经典 Roguelike 游戏 Brogue 的社区续作（Community Edition）。本项目在 Brogue CE 1.16 基础上做了完整中文翻译与中文显示支持。
 
 ## 下载
 
-直接玩，不用安装：去 [Releases](../../releases) 下载 `BrogueCE-1.15.1-zh-Windows.zip`（Windows 64 位），解压后双击 `brogue.exe` 即可。
+直接玩，不用安装：去 [Releases](../../releases) 下载 `BrogueCE-1.16-zh-Windows.zip`（Windows 64 位），解压后双击 `brogue.exe` 即可。
 
 压缩包里有：`brogue.exe`、三个 SDL 运行库（`SDL2.dll`、`SDL2_image.dll`、`SDL2_ttf.dll`）、字体与贴图资源（`assets/`）、按键说明（`keymap.txt`）和安装说明（`README-安装说明.txt`）。
 
